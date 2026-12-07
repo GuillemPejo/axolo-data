@@ -1,0 +1,92 @@
+{
+ "lang": "en",
+ "items": [
+  {
+   "id": "ef-0201-01",
+   "md": "02-01",
+   "year": 1884,
+   "cat": "words",
+   "hook": "The first part of the Oxford English Dictionary came out in 1884 and only reached \"Ant\"",
+   "body": "The first fascicle was published on 1 February 1884, 23 years after Coleridge's sample pages. Its 352 pages covered words from A to Ant.",
+   "src": "Wikipedia · Oxford English Dictionary",
+   "url": "https://en.wikipedia.org/wiki/Oxford_English_Dictionary",
+   "evidence": [
+    "The first dictionary fascicle was published on 1 February 1884",
+    "words from A to Ant"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0202-01",
+   "md": "02-02",
+   "year": 2004,
+   "cat": "sports",
+   "hook": "In 2004, Federer reached No. 1 and held it for 237 straight weeks",
+   "body": "In February 2004 Roger Federer became world No. 1 in men's tennis and stayed there for a record 237 consecutive weeks, until August 2008.",
+   "src": "Wikipedia · Roger Federer",
+   "url": "https://en.wikipedia.org/wiki/Roger_Federer",
+   "evidence": [
+    "1 for a record 237 consecutive weeks beginning in February 2004"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0203-01",
+   "md": "02-03",
+   "year": 1966,
+   "cat": "space",
+   "hook": "In 1966, Luna 9 made the first soft landing on the Moon",
+   "body": "On 3 February 1966, the Soviet Luna 9 became the first spacecraft to land softly on the Moon and send back images from its surface.",
+   "src": "Wikipedia · Luna 9",
+   "url": "https://en.wikipedia.org/wiki/Luna_9",
+   "evidence": [
+    "On 3 February 1966, the Luna 9 spacecraft became the first spacecraft to achieve a soft landing on the Moon and return imagery from its surface"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0204-01",
+   "md": "02-04",
+   "year": 2004,
+   "cat": "inventions",
+   "hook": "Facebook launched in 2004 for Harvard students only",
+   "body": "On February 4, 2004, Mark Zuckerberg launched \"TheFacebook\". At first it was only for Harvard students before expanding to other universities.",
+   "src": "Wikipedia · Facebook",
+   "url": "https://en.wikipedia.org/wiki/Facebook",
+   "evidence": [
+    "On February 4, 2004, Zuckerberg launched \"TheFacebook\"",
+    "The service was initially targeted to Harvard students only"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0205-01",
+   "md": "02-05",
+   "year": 1852,
+   "cat": "art",
+   "hook": "In 1852, the Hermitage in Saint Petersburg opened to the public",
+   "body": "The New Hermitage opened to the public on 5 February 1852. The museum was founded in 1764, when Catherine the Great bought a collection of paintings.",
+   "src": "Wikipedia · Hermitage Museum",
+   "url": "https://en.wikipedia.org/wiki/Hermitage_Museum",
+   "evidence": [
+    "The New Hermitage was opened to the public on 5 February 1852",
+    "It was founded in 1764 when Empress Catherine the Great acquired a collection of paintings"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0206-01",
+   "md": "02-06",
+   "year": 1959,
+   "cat": "inventions",
+   "hook": "In 1959, the integrated circuit, the heart of every chip, was patented",
+   "body": "Jack Kilby's patent for \"Miniaturized electronic circuits\", the first integrated circuit, was filed on February 6, 1959.",
+   "src": "Wikipedia · Jack Kilby",
+   "url": "https://en.wikipedia.org/wiki/Jack_Kilby",
+   "evidence": [
+    "Patent 3,138,743 for \"Miniaturized electronic circuits,\" the first integrated circuit, was filed on February 6, 1959"
+   ],
+   "verified": "2026-12-07"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "lang": "es",
+ "items": [
+  {
+   "id": "ef-0201-01",
+   "md": "02-01",
+   "year": 1884,
+   "cat": "words",
+   "hook": "El primer fascículo del diccionario Oxford salió en 1884, tras 23 años de espera",
+   "body": "El 1 de febrero de 1884 se publicó la primera entrega del Oxford English Dictionary, 23 años después de las páginas de prueba de Coleridge.",
+   "src": "Wikipedia · Oxford English Dictionary",
+   "url": "https://es.wikipedia.org/wiki/Oxford_English_Dictionary",
+   "evidence": [
+    "El 1 de febrero de 1884, 23 años tras las páginas de prueba de Coleridge, se publicó finalmente la primera entrega"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0202-01",
+   "md": "02-02",
+   "year": 2004,
+   "cat": "sports",
+   "hook": "En 2004, Federer llegó al número 1 y no lo soltó en 237 semanas",
+   "body": "Su primer periodo como número uno del tenis fue del 2 de febrero de 2004 al 17 de agosto de 2008: 237 semanas seguidas, un récord.",
+   "src": "Wikipedia · Roger Federer",
+   "url": "https://es.wikipedia.org/wiki/Roger_Federer",
+   "evidence": [
+    "Su primer período como número uno fue del 2 de febrero de 2004 hasta el 17 de agosto de 2008",
+    "Posee el récord de mayor número de semanas consecutivas como número 1 del mundo, con 237"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0203-01",
+   "md": "02-03",
+   "year": 1966,
+   "cat": "space",
+   "hook": "En 1966, la sonda soviética Luna 9 se posó con éxito en la Luna",
+   "body": "Lanzada el 31 de enero de 1966, la Luna 9 alunizó el 3 de febrero de ese mismo año en el Océano de las Tormentas.",
+   "src": "Wikipedia · Luna 9",
+   "url": "https://es.wikipedia.org/wiki/Luna_9",
+   "evidence": [
+    "La sonda fue lanzada el 31 de enero de 1966 desde el Cosmódromo de Baikonur",
+    "La sonda alunizó exitosamente el 3 de febrero del mismo año en el Océano de las Tormentas"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0204-01",
+   "md": "02-04",
+   "year": 2004,
+   "cat": "inventions",
+   "hook": "Facebook nació en 2004 solo para estudiantes de Harvard",
+   "body": "Mark Zuckerberg y sus compañeros lanzaron el sitio el 4 de febrero de 2004. Al principio solo podían entrar estudiantes de Harvard; luego se abrió a otras universidades.",
+   "src": "Wikipedia · Facebook",
+   "url": "https://es.wikipedia.org/wiki/Facebook",
+   "evidence": [
+    "Su sitio web fue lanzado el 4 de febrero de 2004 por Mark Zuckerberg",
+    "Inicialmente, los fundadores limitaron la membresía del sitio web a los estudiantes de Harvard"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0205-01",
+   "md": "02-05",
+   "year": 1852,
+   "cat": "art",
+   "hook": "En 1852, el Hermitage de San Petersburgo abrió sus puertas al público",
+   "body": "El Nuevo Hermitage se abrió al público el 5 de febrero de 1852. Su nombre viene del francés «ermitage», el refugio de un ermitaño, y hoy es uno de los mayores museos del mundo.",
+   "src": "Wikipedia · Museo del Hermitage",
+   "url": "https://es.wikipedia.org/wiki/Museo_del_Hermitage",
+   "evidence": [
+    "El nuevo Hermitage se abrió al público el 5 de febrero de 1852",
+    "proveniente del francés ermitage, «ermita», «refugio del ermitaño»"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0206-01",
+   "md": "02-06",
+   "year": 1959,
+   "cat": "inventions",
+   "hook": "En 1959 se patentó el circuito integrado, el corazón de los chips",
+   "body": "Jack Kilby pidió el 6 de febrero de 1959 la patente de sus «circuitos electrónicos en miniatura», que se consideran el nacimiento del circuito integrado. En 2000 recibió el Nobel de Física.",
+   "src": "Wikipedia · Jack S. Kilby",
+   "url": "https://es.wikipedia.org/wiki/Jack_S._Kilby",
+   "evidence": [
+    "El invento de Kilby fue patentado el 6 de febrero de 1959, bajo el título \"Circuitos electrónicos en miniatura\", lo que se considera el nacimiento del circuito integrado",
+    "Fue galardonado con el Premio Nobel de Física en 2000",
+    "solicitada el 6 de febrero de 1959, concedida en junio de 1964"
+   ],
+   "verified": "2026-12-07"
+  }
+ ]
+}
