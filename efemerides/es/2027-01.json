@@ -1,0 +1,461 @@
+{
+ "lang": "es",
+ "items": [
+  {
+   "id": "ef-0101-01",
+   "md": "01-01",
+   "year": 1801,
+   "cat": "space",
+   "hook": "El primer día del siglo XIX se descubrió Ceres, que pasó por planeta",
+   "body": "Giuseppe Piazzi la descubrió el 1 de enero de 1801 desde Palermo. Se consideró un planeta, luego un asteroide, y hoy es un planeta enano: el objeto más grande del cinturón de asteroides.",
+   "src": "Wikipedia · Ceres (planeta enano)",
+   "url": "https://es.wikipedia.org/wiki/Ceres_(planeta_enano)",
+   "evidence": [
+    "Fue el primer asteroide descubierto, el 1 de enero de 1801, por el astrónomo y sacerdote Giuseppe Piazzi",
+    "Originalmente fue considerado un planeta"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0102-01",
+   "md": "01-02",
+   "year": 1959,
+   "cat": "space",
+   "hook": "En 1959, una sonda escapó por primera vez de la gravedad de la Tierra",
+   "body": "El 2 de enero de 1959, tras tres intentos fallidos, se lanzó la sonda soviética Luna 1, llamada Mechta («Sueño»). Fue la primera nave en alcanzar la velocidad de escape de la Tierra.",
+   "src": "Wikipedia · Mechta",
+   "url": "https://es.wikipedia.org/wiki/Mechta",
+   "evidence": [
+    "el 2 de enero de 1959, el Luna 1 fue lanzada con éxito convirtiéndose en la primera nave en alcanzar la velocidad de escape de la Tierra"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0103-01",
+   "md": "01-03",
+   "year": 2019,
+   "cat": "space",
+   "hook": "En 2019, una nave aterrizó por primera vez en la cara oculta de la Luna",
+   "body": "La sonda china Chang'e 4 alunizó el 3 de enero de 2019 en el lado oculto de la Luna, el primer aterrizaje allí. Ese mismo día se bautizó su vehículo explorador: Yutu-2, «Conejo de Jade 2».",
+   "src": "Wikipedia · Chang'e 4",
+   "url": "https://es.wikipedia.org/wiki/Chang%27e_4",
+   "evidence": [
+    "alunizando con éxito el 3 de enero de 2019, por lo que ha sido el primer alunizaje en el lado oculto de la Luna"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0104-01",
+   "md": "01-04",
+   "year": 2010,
+   "cat": "records",
+   "hook": "En 2010 se inauguró el Burj Khalifa, el edificio más alto del mundo",
+   "body": "El rascacielos de Dubái abrió oficialmente el 4 de enero de 2010, con fuegos artificiales. Mide 828 metros hasta el tejado y 830 en total, y es el edificio más alto del mundo desde 2009.",
+   "src": "Wikipedia · Burj Khalifa",
+   "url": "https://es.wikipedia.org/wiki/Burj_Khalifa",
+   "evidence": [
+    "El edificio se inauguró oficialmente el 4 de enero de 2010",
+    "El 4 de enero de 2010 el rascacielos es inaugurado con un espectáculo de fuegos artificiales"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0105-01",
+   "md": "01-05",
+   "year": 1933,
+   "cat": "places",
+   "hook": "En 1933 empezaron las obras del puente Golden Gate",
+   "body": "La construcción del puente colgante de San Francisco comenzó el 5 de enero de 1933 y acabó en 1937. Mide unos 1.280 metros y cuelga de dos torres de 227 metros.",
+   "src": "Wikipedia · Puente Golden Gate",
+   "url": "https://es.wikipedia.org/wiki/Puente_Golden_Gate",
+   "evidence": [
+    "La construcción comenzó el 5 de enero de 1933",
+    "construido entre 1933 y 1937, con una longitud aproximada de 1280 metros, está suspendido de dos torres de 227 m de altura"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0106-01",
+   "md": "01-06",
+   "year": 1838,
+   "cat": "inventions",
+   "hook": "El primer mensaje del telégrafo de Morse y Vail, en 1838, pedía paciencia",
+   "body": "El 6 de enero de 1838, en la fundición Speedwell, el telégrafo de Morse y Vail transmitió su primer mensaje completo por unos 3 km de cable: «A patient waiter is no loser» («quien espera con paciencia no pierde»).",
+   "src": "Wikipedia · Alfred Vail",
+   "url": "https://es.wikipedia.org/wiki/Alfred_Vail",
+   "evidence": [
+    "La primera transmisión efectiva y completa que se realizó con el nuevo sistema fue en la propia fundición Speedwell el 6 de enero de 1838",
+    "El mensaje rezaba \"A patient waiter is no loser\""
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0107-01",
+   "md": "01-07",
+   "year": 1610,
+   "cat": "space",
+   "hook": "En 1610, Galileo vio por primera vez las lunas de Júpiter",
+   "body": "El 7 de enero de 1610, Galileo avistó unos puntos junto a Júpiter. Tras observarlos varios días, concluyó que giraban a su alrededor: eran Ío, Europa, Ganímedes y Calisto.",
+   "src": "Wikipedia · Satélite galileano",
+   "url": "https://es.wikipedia.org/wiki/Sat%C3%A9lite_galileano",
+   "evidence": [
+    "Fueron avistados por Galileo el 7 de enero de 1610, y tras observarlos durante varios días concluyó que estaban orbitando Júpiter"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0108-01",
+   "md": "01-08",
+   "year": 1889,
+   "cat": "inventions",
+   "hook": "En 1889 se patentó la máquina de tarjetas perforadas de la que salió IBM",
+   "body": "El 8 de enero de 1889, Herman Hollerith obtuvo la patente de su tabulador de tarjetas perforadas. Su empresa acabó fusionándose en la compañía que luego se llamó IBM.",
+   "src": "Wikipedia · Herman Hollerith",
+   "url": "https://es.wikipedia.org/wiki/Herman_Hollerith",
+   "evidence": [
+    "la patente estadounidense 395.782 fue concedida el 8 de enero de 1889"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0109-01",
+   "md": "01-09",
+   "year": 1923,
+   "cat": "hispanic",
+   "hook": "En 1923 voló en Getafe el autogiro, el invento de un español",
+   "body": "El 9 de enero de 1923 se probó con éxito en el aeródromo de Getafe el autogiro de Juan de la Cierva, pilotado por el teniente Alejandro Gómez Spencer.",
+   "src": "Wikipedia · Juan de la Cierva",
+   "url": "https://es.wikipedia.org/wiki/Juan_de_la_Cierva",
+   "evidence": [
+    "El nuevo aparato corregido se probó exitosamente el 9 de enero de 1923 en el aeródromo de Getafe pilotado por el teniente Alejandro Gómez Spencer"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0110-01",
+   "md": "01-10",
+   "year": 1863,
+   "cat": "places",
+   "hook": "El primer metro del mundo abrió en Londres en 1863 y funcionaba con vapor",
+   "body": "El 10 de enero de 1863 se abrió al público el Metropolitan Railway: coches de madera con luces de gas, arrastrados por locomotoras de vapor bajo tierra.",
+   "src": "Wikipedia · Metropolitan Railway",
+   "url": "https://es.wikipedia.org/wiki/Metropolitan_Railway",
+   "evidence": [
+    "Se abrió al público el 10 de enero de 1863 con coches de madera iluminados con luces de gas y remolcados por locomotoras de vapor"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0111-01",
+   "md": "01-11",
+   "year": 1922,
+   "cat": "body",
+   "hook": "En 1922, un chico de 13 años recibió la primera inyección de insulina",
+   "body": "Leonard Thompson era diabético, pesaba solo 29 kilos y estaba ingresado en Toronto cuando, el 11 de enero de 1922, recibió la primera dosis de insulina.",
+   "src": "Wikipedia · Leonard Thompson",
+   "url": "https://es.wikipedia.org/wiki/Leonard_Thompson",
+   "evidence": [
+    "Pesaba tan solo 29 kg.",
+    "Recibió su primera dosis de insulina, por medio de una inyección en Toronto (Ontario), el 11 de enero de 1922",
+    "Thompson tenía trece años de edad"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0112-01",
+   "md": "01-12",
+   "year": 2004,
+   "cat": "ocean",
+   "hook": "En 2004 zarpó el Queen Mary 2, entonces el mayor barco de pasajeros",
+   "body": "El transatlántico se hizo a la mar en su viaje inaugural el 12 de enero de 2004. Fue el barco de pasajeros más grande del mundo hasta 2006.",
+   "src": "Wikipedia · RMS Queen Mary 2",
+   "url": "https://es.wikipedia.org/wiki/RMS_Queen_Mary_2",
+   "evidence": [
+    "Se hizo a la mar el 12 de enero de 2004",
+    "el Queen Mary 2 fue el barco de pasajeros más grande del mundo"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0113-01",
+   "md": "01-13",
+   "year": 1968,
+   "cat": "art",
+   "hook": "En 1968, Johnny Cash grabó un disco en directo dentro de una cárcel",
+   "body": "El 13 de enero de 1968, Johnny Cash dio dos conciertos en la prisión estatal de Folsom (California). Le rondaba la idea desde su canción «Folsom Prison Blues», de 1955.",
+   "src": "Wikipedia · At Folsom Prison",
+   "url": "https://es.wikipedia.org/wiki/At_Folsom_Prison",
+   "evidence": [
+    "Cash, realizó dos conciertos en dicha prisión; ambos el 13 de enero de 1968",
+    "Desde que publicó su canción Folsom Prison Blues en 1955"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0114-01",
+   "md": "01-14",
+   "year": 1973,
+   "cat": "art",
+   "hook": "En 1973, Elvis dio un concierto en Hawái que se vio en directo vía satélite",
+   "body": "El concierto «Aloha from Hawaii» se celebró en Honolulú el 14 de enero de 1973 y se transmitió vía satélite a Asia y Oceanía. Fue el programa con más audiencia de la NBC ese año.",
+   "src": "Wikipedia · Aloha from Hawaii (concierto)",
+   "url": "https://es.wikipedia.org/wiki/Aloha_from_Hawaii_(concierto)",
+   "evidence": [
+    "fue transmitido vía satélite a la audiencia en países de Asia y Oceanía el 14 de enero de 1973",
+    "El show del 14 de enero se convirtió en el programa de mayor rating de la cadena NBC de ese año"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0115-01",
+   "md": "01-15",
+   "year": 2001,
+   "cat": "inventions",
+   "hook": "En 2001 nació Wikipedia, como un proyecto auxiliar de otra enciclopedia",
+   "body": "Wikipedia se creó el 15 de enero de 2001 para acelerar Nupedia, una enciclopedia con revisión por expertos que avanzaba muy despacio. Nupedia ya no existe; Wikipedia, sí.",
+   "src": "Wikipedia · Historia de Wikipedia",
+   "url": "https://es.wikipedia.org/wiki/Historia_de_Wikipedia",
+   "evidence": [
+    "Wikipedia, la enciclopedia libre, fue creada el 15 de enero de 2001, como proyecto de edición abierta que pretendía agilizar y flexibilizar el desarrollo de la hoy extinta enciclopedia con revisión por pares Nupedia"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0116-01",
+   "md": "01-16",
+   "year": 1969,
+   "cat": "space",
+   "hook": "En 1969, la Soyuz 4 despegó con un cosmonauta y volvió con tres",
+   "body": "La Soyuz 4 se acopló en órbita con la Soyuz 5 y, el 16 de enero de 1969, dos cosmonautas salieron al espacio para pasar de una nave a la otra. La Soyuz 4 regresó a tierra con tres tripulantes.",
+   "src": "Wikipedia · Soyuz 4",
+   "url": "https://es.wikipedia.org/wiki/Soyuz_4",
+   "evidence": [
+    "EVA 1 comienzo: 16 de enero de 1969",
+    "La misión de Soyuz 4 se acopló con la Soyuz 5",
+    "la Soyuz 4 regresó con tres cosmonautas a tierra"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0117-01",
+   "md": "01-17",
+   "year": 1773,
+   "cat": "history",
+   "hook": "En 1773, un barco cruzó por primera vez el círculo polar antártico",
+   "body": "El 17 de enero de 1773, el Resolution de James Cook fue el primer barco en cruzar el círculo polar antártico. En ese mismo viaje lo cruzó dos veces más.",
+   "src": "Wikipedia · Segundo viaje de James Cook",
+   "url": "https://es.wikipedia.org/wiki/Segundo_viaje_de_James_Cook",
+   "evidence": [
+    "El 17 de enero de 1773, Resolution fue el primer barco en cruzar el círculo polar antártico, haciéndolo dos veces más en el viaje"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0118-01",
+   "md": "01-18",
+   "year": 1911,
+   "cat": "inventions",
+   "hook": "En 1911, un avión aterrizó por primera vez sobre un barco",
+   "body": "El 18 de enero de 1911, Eugene Ely posó su biplano Curtiss en una plataforma del crucero USS Pennsylvania, anclado en la bahía de San Francisco.",
+   "src": "Wikipedia · Eugene Burton Ely",
+   "url": "https://es.wikipedia.org/wiki/Eugene_Burton_Ely",
+   "evidence": [
+    "el 18 de enero de 1911, Ely aterrizó su avión Curtiss Pusher en una plataforma del crucero blindado USS Pennsylvania anclado en la bahía de San Francisco"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0119-01",
+   "md": "01-19",
+   "year": 2024,
+   "cat": "space",
+   "hook": "En 2024, Japón se convirtió en el quinto país en posarse en la Luna",
+   "body": "El módulo SLIM aterrizó el 19 de enero de 2024 a las 15:20 UTC. La misión buscaba posarse con una precisión de 100 metros, cuando el Apolo 11 tenía un margen de kilómetros.",
+   "src": "Wikipedia · SLIM (módulo de aterrizaje)",
+   "url": "https://es.wikipedia.org/wiki/SLIM_(m%C3%B3dulo_de_aterrizaje)",
+   "evidence": [
+    "Aterrizó el 19 de enero de 2024 a las 15:20 UTC, convirtiendo a Japón en el quinto país en aterrizar suavemente en la superficie de la Luna",
+    "La misión apunta a un rango de precisión de 100 metros"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0120-01",
+   "md": "01-20",
+   "year": 1576,
+   "cat": "hispanic",
+   "hook": "En 1576 se fundó León, en México, hoy gran ciudad del calzado",
+   "body": "La Villa de León se fundó el 20 de enero de 1576. En 1830 tomó su nombre actual en honor a los hermanos Aldama, de la independencia de México, y hoy celebra ferias de la industria del calzado.",
+   "src": "Wikipedia · León de Los Aldama",
+   "url": "https://es.wikipedia.org/wiki/Le%C3%B3n_de_Los_Aldama",
+   "evidence": [
+    "Fue fundada el 20 de enero de 1576 por Martín Enríquez de Almansa bajo el nombre de Villa de León",
+    "exposiciones de la industria del calzado"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0121-01",
+   "md": "01-21",
+   "year": 1976,
+   "cat": "inventions",
+   "hook": "En 1976, el Concorde empezó a llevar pasajeros a velocidad supersónica",
+   "body": "Los vuelos regulares empezaron el 21 de enero de 1976, con rutas como Londres-Baréin y París-Río de Janeiro. Llegaba a su destino en la mitad de tiempo que un avión normal.",
+   "src": "Wikipedia · Concorde",
+   "url": "https://es.wikipedia.org/wiki/Concorde",
+   "evidence": [
+    "Los vuelos regulares del Concorde comenzaron el 21 de enero de 1976 con las rutas Londres-Baréin, París-Río de Janeiro",
+    "Podía llegar a los destinos en la mitad de tiempo que un avión comercial convencional"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0122-01",
+   "md": "01-22",
+   "year": 1970,
+   "cat": "inventions",
+   "hook": "En 1970 el Jumbo empezó a llevar pasajeros entre Nueva York y Londres",
+   "body": "El Boeing 747 entró en servicio el 22 de enero de 1970 con Pan Am. Fue el mayor avión de pasajeros del mundo durante 36 años, hasta el Airbus A380.",
+   "src": "Wikipedia · Boeing 747",
+   "url": "https://es.wikipedia.org/wiki/Boeing_747",
+   "evidence": [
+    "El 747 entró en servicio el 22 de enero de 1970, en una ruta de Pan Am desde Nueva York hasta Londres",
+    "fue el mayor avión de pasajeros del mundo durante 36 años"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0123-01",
+   "md": "01-23",
+   "year": 1960,
+   "cat": "ocean",
+   "hook": "En 1960, dos hombres bajaron a casi 11 km de profundidad",
+   "body": "El 23 de enero de 1960, el batiscafo Trieste, con Don Walsh y Jacques Piccard, bajó a unos 10.900 metros en la fosa de las Marianas, cerca de Guam.",
+   "src": "Wikipedia · Batiscafo Trieste",
+   "url": "https://es.wikipedia.org/wiki/Batiscafo_Trieste",
+   "evidence": [
+    "El 23 de enero de 1960, el Batiscafo \"Trieste\", tripulado por el teniente Don Walsh",
+    "En 1960 alcanzó una profundidad de inmersión récord de 10.900 m en la fosa de las Marianas"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0124-01",
+   "md": "01-24",
+   "year": 1848,
+   "cat": "history",
+   "hook": "En 1848, unas pepitas en un molino desataron la fiebre del oro de California",
+   "body": "El 24 de enero de 1848, mientras construían un molino en Sutter's Mill, James Marshall y sus hombres encontraron oro. Unas 300.000 personas acabaron emigrando a California.",
+   "src": "Wikipedia · Fiebre del oro de California",
+   "url": "https://es.wikipedia.org/wiki/Fiebre_del_oro_de_California",
+   "evidence": [
+    "El 24 de enero de 1848, en Sutter's Mill, el rancho del general John Sutter",
+    "alrededor de trescientas mil personas emigraron a California"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0125-01",
+   "md": "01-25",
+   "year": 1964,
+   "cat": "sports",
+   "hook": "Nike nació en 1964 con otro nombre: Blue Ribbon Sports",
+   "body": "Phil Knight y su entrenador Bill Bowerman la fundaron el 25 de enero de 1964. No pasó a llamarse Nike, como la diosa griega de la victoria, hasta 1971.",
+   "src": "Wikipedia · Nike",
+   "url": "https://es.wikipedia.org/wiki/Nike",
+   "evidence": [
+    "La empresa fue fundada el 25 de enero de 1964 como \"Blue Ribbons Sports\" por Phil Knight y Bill Bowerman",
+    "se convirtió oficialmente en Nike Inc., el 30 de mayo de 1971"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0126-01",
+   "md": "01-26",
+   "year": 1926,
+   "cat": "inventions",
+   "hook": "En 1926 se hizo la primera demostración pública de televisión",
+   "body": "El 26 de enero de 1926, John Logie Baird enseñó su televisión mecánica a un grupo de científicos en su laboratorio del Soho, en Londres.",
+   "src": "Wikipedia · John Logie Baird",
+   "url": "https://es.wikipedia.org/wiki/John_Logie_Baird",
+   "evidence": [
+    "El 26 de enero de 1926, realizó en su laboratorio del número 22 de Frith Street, en el Distrito de Soho, Londres la primera demostración pública de un sistema real de televisión"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0127-01",
+   "md": "01-27",
+   "year": 1820,
+   "cat": "places",
+   "hook": "En 1820 se vio por primera vez tierra firme de la Antártida",
+   "body": "El 27 de enero de 1820, la expedición rusa de Bellingshausen avistó tierras continentales de la Antártida. No llegó a desembarcar, pero muchas fuentes le atribuyen el descubrimiento.",
+   "src": "Wikipedia · Fabian Gottlieb von Bellingshausen",
+   "url": "https://es.wikipedia.org/wiki/Fabian_Gottlieb_von_Bellingshausen",
+   "evidence": [
+    "el 27 de enero de 1820 avista las tierras continentales de la Antártida",
+    "por lo que numerosas fuentes lo consideran descubridor"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0128-01",
+   "md": "01-28",
+   "year": 1958,
+   "cat": "inventions",
+   "hook": "Las piezas de Lego de 1958 aún encajan con las de hoy",
+   "body": "El 28 de enero de 1958 se pidió en Dinamarca la patente del ladrillo Lego moderno. Los de ese año todavía se pueden encajar con los que se fabrican ahora.",
+   "src": "Wikipedia · Lego (juguete)",
+   "url": "https://es.wikipedia.org/wiki/Lego_(juguete)",
+   "evidence": [
+    "El 28 de enero de 1958 se presentó una solicitud de patente para el diseño moderno de ladrillos Lego en Dinamarca",
+    "Los ladrillos Lego de 1958 todavía se entrelazan con los fabricados en la actualidad"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0129-01",
+   "md": "01-29",
+   "year": 1886,
+   "cat": "inventions",
+   "hook": "En 1886, Carl Benz pidió la patente del primer automóvil",
+   "body": "El 29 de enero de 1886, Benz solicitó la patente de su Motorwagen, considerado el primer vehículo diseñado para un motor de combustión interna. El primer viaje en automóvil lo hizo su mujer, Bertha, en 1888.",
+   "src": "Wikipedia · Benz Patent-Motorwagen",
+   "url": "https://es.wikipedia.org/wiki/Benz_Patent-Motorwagen",
+   "evidence": [
+    "Obtuvo la patente alemana número 37435, a la que aspiraba Benz el 29 de enero de 1886",
+    "También fue ella la que realizó el primer viaje en automóvil, en agosto de 1888"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0130-01",
+   "md": "01-30",
+   "year": 1969,
+   "cat": "art",
+   "hook": "El último concierto de los Beatles, en 1969, fue en una azotea de Londres",
+   "body": "A mediodía del 30 de enero de 1969 tocaron por sorpresa en la azotea de Apple Corps, con Billy Preston. Unos 40 minutos y casi sin público: fue su último concierto en vivo.",
+   "src": "Wikipedia · Concierto de The Beatles en la azotea",
+   "url": "https://es.wikipedia.org/wiki/Concierto_de_The_Beatles_en_la_azotea",
+   "evidence": [
+    "A mediodía del 30 de enero de 1969, la banda británica The Beatles comenzaba el llamado Concierto en la azotea",
+    "tocaron durante unos 40 minutos en el que sería su último concierto en vivo"
+   ],
+   "verified": "2026-12-07"
+  },
+  {
+   "id": "ef-0131-01",
+   "md": "01-31",
+   "year": 1862,
+   "cat": "space",
+   "hook": "En 1862 se vio por fin la compañera invisible de Sirio",
+   "body": "Bessel había deducido en 1844 que Sirio tenía una compañera. El 31 de enero de 1862, Alvan Graham Clark la observó por primera vez: hoy la llamamos Sirio B y es una enana blanca.",
+   "src": "Wikipedia · Sirio",
+   "url": "https://es.wikipedia.org/wiki/Sirio",
+   "evidence": [
+    "Casi dos décadas más tarde, el 31 de enero de 1862, el astrónomo y fabricante de telescopios estadounidense Alvan Graham Clark"
+   ],
+   "verified": "2026-12-07"
+  }
+ ]
+}
