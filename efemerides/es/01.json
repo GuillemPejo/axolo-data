@@ -1,0 +1,625 @@
+{
+ "lang": "es",
+ "items": [
+  {
+   "id": "ef-0101-01",
+   "md": "01-01",
+   "year": 1801,
+   "cat": "space",
+   "hook": "El primer día del siglo XIX se descubrió Ceres, que pasó por planeta",
+   "body": "Giuseppe Piazzi la descubrió el 1 de enero de 1801 desde Palermo. Se consideró un planeta, luego un asteroide, y hoy es un planeta enano: el objeto más grande del cinturón de asteroides.",
+   "src": "Wikipedia · Ceres (planeta enano)",
+   "url": "https://es.wikipedia.org/wiki/Ceres_(planeta_enano)"
+  },
+  {
+   "id": "ef-0101-02",
+   "md": "01-01",
+   "year": 1739,
+   "cat": "places",
+   "hook": "En 1739, un marino avistó la isla deshabitada más remota del planeta",
+   "body": "La isla Bouvet fue avistada por primera vez el 1 de enero de 1739 por una expedición del francés Jean Baptiste Charles Bouvet de Lozier. Es la isla deshabitada más remota del planeta.",
+   "src": "Wikipedia · Isla Bouvet",
+   "url": "https://es.wikipedia.org/wiki/Isla_Bouvet"
+  },
+  {
+   "id": "ef-0102-01",
+   "md": "01-02",
+   "year": 1959,
+   "cat": "space",
+   "hook": "En 1959, una sonda escapó por primera vez de la gravedad de la Tierra",
+   "body": "El 2 de enero de 1959, tras tres intentos fallidos, se lanzó la sonda soviética Luna 1, llamada Mechta («Sueño»). Fue la primera nave en alcanzar la velocidad de escape de la Tierra.",
+   "src": "Wikipedia · Mechta",
+   "url": "https://es.wikipedia.org/wiki/Mechta"
+  },
+  {
+   "id": "ef-0102-02",
+   "md": "01-02",
+   "year": 1678,
+   "cat": "art",
+   "hook": "En 1678 abrió en Hamburgo la primera ópera pública de Alemania",
+   "body": "El 2 de enero de 1678 se inauguró en Hamburgo la Oper am Gänsemarkt, origen de la actual Ópera Estatal. No era un teatro de corte, sino la primera casa pública de ópera de Alemania, fundada por los ciudadanos.",
+   "src": "Wikipedia · Ópera Estatal de Hamburgo",
+   "url": "https://es.wikipedia.org/wiki/%C3%93pera_Estatal_de_Hamburgo"
+  },
+  {
+   "id": "ef-0103-01",
+   "md": "01-03",
+   "year": 2019,
+   "cat": "space",
+   "hook": "En 2019, una nave aterrizó por primera vez en la cara oculta de la Luna",
+   "body": "La sonda china Chang'e 4 alunizó el 3 de enero de 2019 en el lado oculto de la Luna, el primer aterrizaje allí. Ese mismo día se bautizó su vehículo explorador: Yutu-2, «Conejo de Jade 2».",
+   "src": "Wikipedia · Chang'e 4",
+   "url": "https://es.wikipedia.org/wiki/Chang%27e_4"
+  },
+  {
+   "id": "ef-0103-02",
+   "md": "01-03",
+   "year": 1892,
+   "cat": "words",
+   "hook": "En 1892 nació Tolkien, que de niño ya inventaba lenguas",
+   "body": "J. R. R. Tolkien nació el 3 de enero de 1892 en Bloemfontein, en el Estado Libre de Orange. De niño se entretenía inventando lenguas con su prima Mary; de mayor escribió El hobbit y El Señor de los Anillos.",
+   "src": "Wikipedia · J. R. R. Tolkien",
+   "url": "https://es.wikipedia.org/wiki/J._R._R._Tolkien"
+  },
+  {
+   "id": "ef-0104-01",
+   "md": "01-04",
+   "year": 2010,
+   "cat": "records",
+   "hook": "En 2010 se inauguró el Burj Khalifa, el edificio más alto del mundo",
+   "body": "El rascacielos de Dubái abrió oficialmente el 4 de enero de 2010, con fuegos artificiales. Mide 828 metros hasta el tejado y 830 en total, y es el edificio más alto del mundo desde 2009.",
+   "src": "Wikipedia · Burj Khalifa",
+   "url": "https://es.wikipedia.org/wiki/Burj_Khalifa"
+  },
+  {
+   "id": "ef-0104-02",
+   "md": "01-04",
+   "year": 1958,
+   "cat": "space",
+   "hook": "En 1958, el Sputnik 1 se desintegró tras dar 1440 vueltas a la Tierra",
+   "body": "El Sputnik 1 se incineró al volver a entrar en la atmósfera el 4 de enero de 1958. Había dado unas 1440 vueltas a la Tierra y recorrido unos 70 millones de kilómetros.",
+   "src": "Wikipedia · Sputnik 1",
+   "url": "https://es.wikipedia.org/wiki/Sputnik_1"
+  },
+  {
+   "id": "ef-0105-01",
+   "md": "01-05",
+   "year": 1933,
+   "cat": "places",
+   "hook": "En 1933 empezaron las obras del puente Golden Gate",
+   "body": "La construcción del puente colgante de San Francisco comenzó el 5 de enero de 1933 y acabó en 1937. Mide unos 1.280 metros y cuelga de dos torres de 227 metros.",
+   "src": "Wikipedia · Puente Golden Gate",
+   "url": "https://es.wikipedia.org/wiki/Puente_Golden_Gate"
+  },
+  {
+   "id": "ef-0105-02",
+   "md": "01-05",
+   "year": 1875,
+   "cat": "art",
+   "hook": "En 1875 se inauguró la Ópera Garnier de París",
+   "body": "El Palacio Garnier de París se inauguró oficialmente el 5 de enero de 1875. Tiene capacidad para unos 2200 espectadores y un escenario en el que caben 450 artistas.",
+   "src": "Wikipedia · Ópera Garnier",
+   "url": "https://es.wikipedia.org/wiki/%C3%93pera_Garnier"
+  },
+  {
+   "id": "ef-0106-01",
+   "md": "01-06",
+   "year": 1838,
+   "cat": "inventions",
+   "hook": "El primer mensaje del telégrafo de Morse y Vail, en 1838, pedía paciencia",
+   "body": "El 6 de enero de 1838, en la fundición Speedwell, el telégrafo de Morse y Vail transmitió su primer mensaje completo por unos 3 km de cable: «A patient waiter is no loser» («quien espera con paciencia no pierde»).",
+   "src": "Wikipedia · Alfred Vail",
+   "url": "https://es.wikipedia.org/wiki/Alfred_Vail"
+  },
+  {
+   "id": "ef-0106-02",
+   "md": "01-06",
+   "year": 1907,
+   "cat": "mind",
+   "hook": "En 1907, Maria Montessori abrió su primera Casa de los Niños",
+   "body": "El 6 de enero de 1907 se inauguró la primera Casa de Niños de Maria Montessori, en el barrio romano de San Lorenzo. Ella observó que aquellos niños no respondían a premios ni castigos.",
+   "src": "Wikipedia · Maria Montessori",
+   "url": "https://es.wikipedia.org/wiki/Maria_Montessori"
+  },
+  {
+   "id": "ef-0107-01",
+   "md": "01-07",
+   "year": 1610,
+   "cat": "space",
+   "hook": "En 1610, Galileo vio por primera vez las lunas de Júpiter",
+   "body": "El 7 de enero de 1610, Galileo avistó unos puntos junto a Júpiter. Tras observarlos varios días, concluyó que giraban a su alrededor: eran Ío, Europa, Ganímedes y Calisto.",
+   "src": "Wikipedia · Satélite galileano",
+   "url": "https://es.wikipedia.org/wiki/Sat%C3%A9lite_galileano"
+  },
+  {
+   "id": "ef-0107-02",
+   "md": "01-07",
+   "year": 1980,
+   "cat": "hispanic",
+   "hook": "En 1980 se emitió el último episodio de El Chavo del 8 como programa propio",
+   "body": "El Chavo del 8 se emitió por última vez como programa independiente el 7 de enero de 1980. Pero el personaje siguió en el programa Chespirito hasta 1992.",
+   "src": "Wikipedia · El Chavo del 8",
+   "url": "https://es.wikipedia.org/wiki/El_Chavo_del_8"
+  },
+  {
+   "id": "ef-0108-01",
+   "md": "01-08",
+   "year": 1889,
+   "cat": "inventions",
+   "hook": "En 1889 se patentó la máquina de tarjetas perforadas de la que salió IBM",
+   "body": "El 8 de enero de 1889, Herman Hollerith obtuvo la patente de su tabulador de tarjetas perforadas. Su empresa acabó fusionándose en la compañía que luego se llamó IBM.",
+   "src": "Wikipedia · Herman Hollerith",
+   "url": "https://es.wikipedia.org/wiki/Herman_Hollerith"
+  },
+  {
+   "id": "ef-0108-02",
+   "md": "01-08",
+   "year": 1942,
+   "cat": "science",
+   "hook": "En 1942 nació Stephen Hawking, autor de Breve historia del tiempo",
+   "body": "Stephen Hawking nació el 8 de enero de 1942 en Oxford. Su libro Breve historia del tiempo estuvo 237 semanas en la lista de superventas del Sunday Times británico.",
+   "src": "Wikipedia · Stephen Hawking",
+   "url": "https://es.wikipedia.org/wiki/Stephen_Hawking"
+  },
+  {
+   "id": "ef-0109-01",
+   "md": "01-09",
+   "year": 1923,
+   "cat": "hispanic",
+   "hook": "En 1923 voló en Getafe el autogiro, el invento de un español",
+   "body": "El 9 de enero de 1923 se probó con éxito en el aeródromo de Getafe el autogiro de Juan de la Cierva, pilotado por el teniente Alejandro Gómez Spencer.",
+   "src": "Wikipedia · Juan de la Cierva",
+   "url": "https://es.wikipedia.org/wiki/Juan_de_la_Cierva"
+  },
+  {
+   "id": "ef-0109-02",
+   "md": "01-09",
+   "year": 2007,
+   "cat": "inventions",
+   "hook": "En 2007, Steve Jobs presentó el primer iPhone",
+   "body": "Steve Jobs anunció públicamente el iPhone en la Macworld el 9 de enero de 2007. Aquel primer modelo aún no tenía tienda de aplicaciones.",
+   "src": "Wikipedia · IPhone",
+   "url": "https://es.wikipedia.org/wiki/IPhone"
+  },
+  {
+   "id": "ef-0110-01",
+   "md": "01-10",
+   "year": 1863,
+   "cat": "places",
+   "hook": "El primer metro del mundo abrió en Londres en 1863 y funcionaba con vapor",
+   "body": "El 10 de enero de 1863 se abrió al público el Metropolitan Railway: coches de madera con luces de gas, arrastrados por locomotoras de vapor bajo tierra.",
+   "src": "Wikipedia · Metropolitan Railway",
+   "url": "https://es.wikipedia.org/wiki/Metropolitan_Railway"
+  },
+  {
+   "id": "ef-0110-02",
+   "md": "01-10",
+   "year": 1927,
+   "cat": "screen",
+   "hook": "En 1927 se estrenó Metrópolis, de Fritz Lang",
+   "body": "Metrópolis se estrenó en Berlín el 10 de enero de 1927. Su rodaje duró 17 meses y fue la primera película declarada Memoria del Mundo por la Unesco.",
+   "src": "Wikipedia · Metrópolis (película de 1927)",
+   "url": "https://es.wikipedia.org/wiki/Metr%C3%B3polis_(pel%C3%ADcula_de_1927)"
+  },
+  {
+   "id": "ef-0111-01",
+   "md": "01-11",
+   "year": 1922,
+   "cat": "body",
+   "hook": "En 1922, un chico de 13 años recibió la primera inyección de insulina",
+   "body": "Leonard Thompson era diabético, pesaba solo 29 kilos y estaba ingresado en Toronto cuando, el 11 de enero de 1922, recibió la primera dosis de insulina.",
+   "src": "Wikipedia · Leonard Thompson",
+   "url": "https://es.wikipedia.org/wiki/Leonard_Thompson"
+  },
+  {
+   "id": "ef-0111-02",
+   "md": "01-11",
+   "year": 1935,
+   "cat": "records",
+   "hook": "En 1935, Amelia Earhart cruzó volando de Hawái a California",
+   "body": "Amelia Earhart salió de Honolulu el 11 de enero de 1935 para volar sobre el Pacífico y aterrizó en Oakland, California, ante una multitud que la vitoreaba.",
+   "src": "Wikipedia · Amelia Earhart",
+   "url": "https://es.wikipedia.org/wiki/Amelia_Earhart"
+  },
+  {
+   "id": "ef-0112-01",
+   "md": "01-12",
+   "year": 2004,
+   "cat": "ocean",
+   "hook": "En 2004 zarpó el Queen Mary 2, entonces el mayor barco de pasajeros",
+   "body": "El transatlántico se hizo a la mar en su viaje inaugural el 12 de enero de 2004. Fue el barco de pasajeros más grande del mundo hasta 2006.",
+   "src": "Wikipedia · RMS Queen Mary 2",
+   "url": "https://es.wikipedia.org/wiki/RMS_Queen_Mary_2"
+  },
+  {
+   "id": "ef-0112-02",
+   "md": "01-12",
+   "year": 2007,
+   "cat": "space",
+   "hook": "En 2007, un cometa se pudo ver a plena luz del día",
+   "body": "El cometa McNaught alcanzó su perihelio el 12 de enero de 2007 y se pudo ver a simple vista, incluso a plena luz del día. Fue el cometa más brillante visto en cuarenta años.",
+   "src": "Wikipedia · Cometa McNaught",
+   "url": "https://es.wikipedia.org/wiki/Cometa_McNaught"
+  },
+  {
+   "id": "ef-0113-01",
+   "md": "01-13",
+   "year": 1968,
+   "cat": "art",
+   "hook": "En 1968, Johnny Cash grabó un disco en directo dentro de una cárcel",
+   "body": "El 13 de enero de 1968, Johnny Cash dio dos conciertos en la prisión estatal de Folsom (California). Le rondaba la idea desde su canción «Folsom Prison Blues», de 1955.",
+   "src": "Wikipedia · At Folsom Prison",
+   "url": "https://es.wikipedia.org/wiki/At_Folsom_Prison"
+  },
+  {
+   "id": "ef-0113-02",
+   "md": "01-13",
+   "year": 1908,
+   "cat": "records",
+   "hook": "En 1908, Henri Farman voló el primer circuito cerrado de un kilómetro",
+   "body": "El 13 de enero de 1908, el aviador Henri Farman logró el primer vuelo en circuito cerrado de un kilómetro.",
+   "src": "Wikipedia · Henri Farman",
+   "url": "https://es.wikipedia.org/wiki/Henri_Farman"
+  },
+  {
+   "id": "ef-0114-01",
+   "md": "01-14",
+   "year": 1973,
+   "cat": "art",
+   "hook": "En 1973, Elvis dio un concierto en Hawái que se vio en directo vía satélite",
+   "body": "El concierto «Aloha from Hawaii» se celebró en Honolulú el 14 de enero de 1973 y se transmitió vía satélite a Asia y Oceanía. Fue el programa con más audiencia de la NBC ese año.",
+   "src": "Wikipedia · Aloha from Hawaii (concierto)",
+   "url": "https://es.wikipedia.org/wiki/Aloha_from_Hawaii_(concierto)"
+  },
+  {
+   "id": "ef-0114-02",
+   "md": "01-14",
+   "year": 2005,
+   "cat": "space",
+   "hook": "En 2005, una sonda aterrizó en Titán, la mayor luna de Saturno",
+   "body": "La sonda Huygens aterrizó en Titán el 14 de enero de 2005. Llevaba un laboratorio robotizado para estudiar la mayor luna de Saturno.",
+   "src": "Wikipedia · Sonda Huygens",
+   "url": "https://es.wikipedia.org/wiki/Sonda_Huygens"
+  },
+  {
+   "id": "ef-0115-01",
+   "md": "01-15",
+   "year": 2001,
+   "cat": "inventions",
+   "hook": "En 2001 nació Wikipedia, como un proyecto auxiliar de otra enciclopedia",
+   "body": "Wikipedia se creó el 15 de enero de 2001 para acelerar Nupedia, una enciclopedia con revisión por expertos que avanzaba muy despacio. Nupedia ya no existe; Wikipedia, sí.",
+   "src": "Wikipedia · Historia de Wikipedia",
+   "url": "https://es.wikipedia.org/wiki/Historia_de_Wikipedia"
+  },
+  {
+   "id": "ef-0115-02",
+   "md": "01-15",
+   "year": 1759,
+   "cat": "art",
+   "hook": "En 1759 abrió el Museo Británico, el primer museo nacional del mundo",
+   "body": "El Museo Británico abrió al público el 15 de enero de 1759 en la mansión Montagu, en el barrio londinense de Bloomsbury. Fue el primer museo nacional del mundo.",
+   "src": "Wikipedia · Museo Británico",
+   "url": "https://es.wikipedia.org/wiki/Museo_Brit%C3%A1nico"
+  },
+  {
+   "id": "ef-0116-01",
+   "md": "01-16",
+   "year": 1969,
+   "cat": "space",
+   "hook": "En 1969, la Soyuz 4 despegó con un cosmonauta y volvió con tres",
+   "body": "La Soyuz 4 se acopló en órbita con la Soyuz 5 y, el 16 de enero de 1969, dos cosmonautas salieron al espacio para pasar de una nave a la otra. La Soyuz 4 regresó a tierra con tres tripulantes.",
+   "src": "Wikipedia · Soyuz 4",
+   "url": "https://es.wikipedia.org/wiki/Soyuz_4"
+  },
+  {
+   "id": "ef-0116-02",
+   "md": "01-16",
+   "year": 1913,
+   "cat": "science",
+   "hook": "En 1913, Ramanujan envió una carta con fórmulas asombrosas",
+   "body": "El 16 de enero de 1913, el matemático indio Srinivasa Ramanujan escribió a G. H. Hardy y le mandó nueve páginas manuscritas. Al principio, Hardy sospechó que podía ser un fraude.",
+   "src": "Wikipedia · Srinivasa Ramanujan",
+   "url": "https://es.wikipedia.org/wiki/Srinivasa_Ramanujan"
+  },
+  {
+   "id": "ef-0117-01",
+   "md": "01-17",
+   "year": 1773,
+   "cat": "history",
+   "hook": "En 1773, un barco cruzó por primera vez el círculo polar antártico",
+   "body": "El 17 de enero de 1773, el Resolution de James Cook fue el primer barco en cruzar el círculo polar antártico. En ese mismo viaje lo cruzó dos veces más.",
+   "src": "Wikipedia · Segundo viaje de James Cook",
+   "url": "https://es.wikipedia.org/wiki/Segundo_viaje_de_James_Cook"
+  },
+  {
+   "id": "ef-0117-02",
+   "md": "01-17",
+   "year": 1929,
+   "cat": "art",
+   "hook": "En 1929, Popeye apareció por primera vez en una tira cómica",
+   "body": "Popeye apareció por primera vez el 17 de enero de 1929 en la tira cómica Thimble Theatre. Su nombre viene del inglés pop-eye, que significa «ojo saltón».",
+   "src": "Wikipedia · Popeye",
+   "url": "https://es.wikipedia.org/wiki/Popeye"
+  },
+  {
+   "id": "ef-0118-01",
+   "md": "01-18",
+   "year": 1911,
+   "cat": "inventions",
+   "hook": "En 1911, un avión aterrizó por primera vez sobre un barco",
+   "body": "El 18 de enero de 1911, Eugene Ely posó su biplano Curtiss en una plataforma del crucero USS Pennsylvania, anclado en la bahía de San Francisco.",
+   "src": "Wikipedia · Eugene Burton Ely",
+   "url": "https://es.wikipedia.org/wiki/Eugene_Burton_Ely"
+  },
+  {
+   "id": "ef-0118-02",
+   "md": "01-18",
+   "year": 1882,
+   "cat": "words",
+   "hook": "En 1882 nació A. A. Milne, el creador de Winnie the Pooh",
+   "body": "A. A. Milne nació el 18 de enero de 1882 en Londres y aprendió a leer solo con dos años. Escribió Winnie the Pooh para su hijo, inspirado por un oso del zoo de Londres del que el niño se enamoró.",
+   "src": "Wikipedia · A. A. Milne",
+   "url": "https://es.wikipedia.org/wiki/A._A._Milne"
+  },
+  {
+   "id": "ef-0119-01",
+   "md": "01-19",
+   "year": 2024,
+   "cat": "space",
+   "hook": "En 2024, Japón se convirtió en el quinto país en posarse en la Luna",
+   "body": "El módulo SLIM aterrizó el 19 de enero de 2024 a las 15:20 UTC. La misión buscaba posarse con una precisión de 100 metros, cuando el Apolo 11 tenía un margen de kilómetros.",
+   "src": "Wikipedia · SLIM (módulo de aterrizaje)",
+   "url": "https://es.wikipedia.org/wiki/SLIM_(m%C3%B3dulo_de_aterrizaje)"
+  },
+  {
+   "id": "ef-0119-02",
+   "md": "01-19",
+   "year": 1983,
+   "cat": "inventions",
+   "hook": "En 1983, Apple presentó el Lisa, un ordenador con nombre de hija",
+   "body": "El Apple Lisa se presentó el 19 de enero de 1983 y costaba 9995 dólares. Décadas después, Steve Jobs reconoció: «Obviamente fue nombrada así por mi hija».",
+   "src": "Wikipedia · Apple Lisa",
+   "url": "https://es.wikipedia.org/wiki/Apple_Lisa"
+  },
+  {
+   "id": "ef-0120-01",
+   "md": "01-20",
+   "year": 1576,
+   "cat": "hispanic",
+   "hook": "En 1576 se fundó León, en México, hoy gran ciudad del calzado",
+   "body": "La Villa de León se fundó el 20 de enero de 1576. En 1830 tomó su nombre actual en honor a los hermanos Aldama, de la independencia de México, y hoy celebra ferias de la industria del calzado.",
+   "src": "Wikipedia · León de Los Aldama",
+   "url": "https://es.wikipedia.org/wiki/Le%C3%B3n_de_Los_Aldama"
+  },
+  {
+   "id": "ef-0120-02",
+   "md": "01-20",
+   "year": 1401,
+   "cat": "history",
+   "hook": "En 1401 abrió en Barcelona el primer banco público de Europa",
+   "body": "El 20 de enero de 1401 se abrió la Taula de canvi de Barcelona, que se convirtió en el primer banco público de Europa.",
+   "src": "Wikipedia · Taula de canvi",
+   "url": "https://es.wikipedia.org/wiki/Taula_de_canvi"
+  },
+  {
+   "id": "ef-0121-01",
+   "md": "01-21",
+   "year": 1976,
+   "cat": "inventions",
+   "hook": "En 1976, el Concorde empezó a llevar pasajeros a velocidad supersónica",
+   "body": "Los vuelos regulares empezaron el 21 de enero de 1976, con rutas como Londres-Baréin y París-Río de Janeiro. Llegaba a su destino en la mitad de tiempo que un avión normal.",
+   "src": "Wikipedia · Concorde",
+   "url": "https://es.wikipedia.org/wiki/Concorde"
+  },
+  {
+   "id": "ef-0121-02",
+   "md": "01-21",
+   "year": 2019,
+   "cat": "space",
+   "hook": "En 2019 hubo un eclipse total de Luna con superluna, la Luna del Lobo",
+   "body": "El 21 de enero de 2019 hubo un eclipse total de Luna que coincidió con una superluna, también llamada Luna del Lobo. Se vio entero desde América del Norte y del Sur y desde partes de Europa y África.",
+   "src": "Wikipedia · Eclipse lunar de enero de 2019",
+   "url": "https://es.wikipedia.org/wiki/Eclipse_lunar_de_enero_de_2019"
+  },
+  {
+   "id": "ef-0122-01",
+   "md": "01-22",
+   "year": 1970,
+   "cat": "inventions",
+   "hook": "En 1970 el Jumbo empezó a llevar pasajeros entre Nueva York y Londres",
+   "body": "El Boeing 747 entró en servicio el 22 de enero de 1970 con Pan Am. Fue el mayor avión de pasajeros del mundo durante 36 años, hasta el Airbus A380.",
+   "src": "Wikipedia · Boeing 747",
+   "url": "https://es.wikipedia.org/wiki/Boeing_747"
+  },
+  {
+   "id": "ef-0122-02",
+   "md": "01-22",
+   "year": 2019,
+   "cat": "hispanic",
+   "hook": "En 2019, el panameño Mariano Rivera entró al Salón de la Fama por unanimidad",
+   "body": "El 22 de enero de 2019, el lanzador panameño Mariano Rivera fue elegido al Salón de la Fama del béisbol con el 100 % de los votos. Fue el primer jugador de las Grandes Ligas elegido de forma unánime.",
+   "src": "Wikipedia · Mariano Rivera",
+   "url": "https://es.wikipedia.org/wiki/Mariano_Rivera"
+  },
+  {
+   "id": "ef-0123-01",
+   "md": "01-23",
+   "year": 1960,
+   "cat": "ocean",
+   "hook": "En 1960, dos hombres bajaron a casi 11 km de profundidad",
+   "body": "El 23 de enero de 1960, el batiscafo Trieste, con Don Walsh y Jacques Piccard, bajó a unos 10.900 metros en la fosa de las Marianas, cerca de Guam.",
+   "src": "Wikipedia · Batiscafo Trieste",
+   "url": "https://es.wikipedia.org/wiki/Batiscafo_Trieste"
+  },
+  {
+   "id": "ef-0123-02",
+   "md": "01-23",
+   "year": 2003,
+   "cat": "space",
+   "hook": "En 2003 llegó la última señal de la Pioneer 10, a 12 000 millones de km",
+   "body": "La última señal de la sonda Pioneer 10 se recibió el 23 de enero de 2003, cuando estaba a doce mil millones de kilómetros de la Tierra. Lleva una placa con un mensaje para cualquier civilización extraterrestre.",
+   "src": "Wikipedia · Pioneer 10",
+   "url": "https://es.wikipedia.org/wiki/Pioneer_10"
+  },
+  {
+   "id": "ef-0124-01",
+   "md": "01-24",
+   "year": 1848,
+   "cat": "history",
+   "hook": "En 1848, unas pepitas en un molino desataron la fiebre del oro de California",
+   "body": "El 24 de enero de 1848, mientras construían un molino en Sutter's Mill, James Marshall y sus hombres encontraron oro. Unas 300.000 personas acabaron emigrando a California.",
+   "src": "Wikipedia · Fiebre del oro de California",
+   "url": "https://es.wikipedia.org/wiki/Fiebre_del_oro_de_California"
+  },
+  {
+   "id": "ef-0124-02",
+   "md": "01-24",
+   "year": 1975,
+   "cat": "art",
+   "hook": "En 1975, Keith Jarrett improvisó un concierto mítico en un piano en mal estado",
+   "body": "El 24 de enero de 1975, Keith Jarrett improvisó en la ópera de Colonia con un piano que tenía cuerdas rotas y pedales que fallaban. Aquel disco, The Köln Concert, es uno de los de jazz más vendidos de la historia.",
+   "src": "Wikipedia · The Köln Concert",
+   "url": "https://es.wikipedia.org/wiki/The_K%C3%B6ln_Concert"
+  },
+  {
+   "id": "ef-0125-01",
+   "md": "01-25",
+   "year": 1964,
+   "cat": "sports",
+   "hook": "Nike nació en 1964 con otro nombre: Blue Ribbon Sports",
+   "body": "Phil Knight y su entrenador Bill Bowerman la fundaron el 25 de enero de 1964. No pasó a llamarse Nike, como la diosa griega de la victoria, hasta 1971.",
+   "src": "Wikipedia · Nike",
+   "url": "https://es.wikipedia.org/wiki/Nike"
+  },
+  {
+   "id": "ef-0125-02",
+   "md": "01-25",
+   "year": 1890,
+   "cat": "records",
+   "hook": "En 1890, Nellie Bly dio la vuelta al mundo en solo 72 días",
+   "body": "La periodista Nellie Bly llegó a Nueva York el 25 de enero de 1890 tras dar la vuelta al mundo en 72 días. Por el camino conoció a Julio Verne, autor de La vuelta al mundo en 80 días.",
+   "src": "Wikipedia · Nellie Bly",
+   "url": "https://es.wikipedia.org/wiki/Nellie_Bly"
+  },
+  {
+   "id": "ef-0126-01",
+   "md": "01-26",
+   "year": 1926,
+   "cat": "inventions",
+   "hook": "En 1926 se hizo la primera demostración pública de televisión",
+   "body": "El 26 de enero de 1926, John Logie Baird enseñó su televisión mecánica a un grupo de científicos en su laboratorio del Soho, en Londres.",
+   "src": "Wikipedia · John Logie Baird",
+   "url": "https://es.wikipedia.org/wiki/John_Logie_Baird"
+  },
+  {
+   "id": "ef-0126-02",
+   "md": "01-26",
+   "year": 1905,
+   "cat": "nature",
+   "hook": "En 1905 apareció en Sudáfrica el diamante en bruto más grande jamás hallado",
+   "body": "El Cullinan fue descubierto el 26 de enero de 1905 en una mina de Sudáfrica. Pesaba 3106 quilates, más de 600 gramos: es el diamante en bruto con calidad de gema más grande jamás encontrado.",
+   "src": "Wikipedia · Cullinan",
+   "url": "https://es.wikipedia.org/wiki/Cullinan"
+  },
+  {
+   "id": "ef-0127-01",
+   "md": "01-27",
+   "year": 1820,
+   "cat": "places",
+   "hook": "En 1820 se vio por primera vez tierra firme de la Antártida",
+   "body": "El 27 de enero de 1820, la expedición rusa de Bellingshausen avistó tierras continentales de la Antártida. No llegó a desembarcar, pero muchas fuentes le atribuyen el descubrimiento.",
+   "src": "Wikipedia · Fabian Gottlieb von Bellingshausen",
+   "url": "https://es.wikipedia.org/wiki/Fabian_Gottlieb_von_Bellingshausen"
+  },
+  {
+   "id": "ef-0127-02",
+   "md": "01-27",
+   "year": 1880,
+   "cat": "inventions",
+   "hook": "En 1880, Edison patentó su bombilla de filamento de carbono",
+   "body": "Thomas Alva Edison patentó el 27 de enero de 1880 una bombilla incandescente de filamento de carbono. No fue el primero en hacer bombillas, pero sí en patentar una viable fuera de los laboratorios.",
+   "src": "Wikipedia · Lámpara incandescente",
+   "url": "https://es.wikipedia.org/wiki/L%C3%A1mpara_incandescente"
+  },
+  {
+   "id": "ef-0128-01",
+   "md": "01-28",
+   "year": 1958,
+   "cat": "inventions",
+   "hook": "Las piezas de Lego de 1958 aún encajan con las de hoy",
+   "body": "El 28 de enero de 1958 se pidió en Dinamarca la patente del ladrillo Lego moderno. Los de ese año todavía se pueden encajar con los que se fabrican ahora.",
+   "src": "Wikipedia · Lego (juguete)",
+   "url": "https://es.wikipedia.org/wiki/Lego_(juguete)"
+  },
+  {
+   "id": "ef-0128-02",
+   "md": "01-28",
+   "year": 1855,
+   "cat": "hispanic",
+   "hook": "En 1855, un tren cruzó por primera vez Panamá de un océano a otro",
+   "body": "El 28 de enero de 1855, el primer tren de pasajeros recorrió el Ferrocarril de Panamá, que une el Atlántico con el Pacífico. Se describió como el primer ferrocarril transcontinental del mundo.",
+   "src": "Wikipedia · Ferrocarril de Panamá",
+   "url": "https://es.wikipedia.org/wiki/Ferrocarril_de_Panam%C3%A1"
+  },
+  {
+   "id": "ef-0129-01",
+   "md": "01-29",
+   "year": 1886,
+   "cat": "inventions",
+   "hook": "En 1886, Carl Benz pidió la patente del primer automóvil",
+   "body": "El 29 de enero de 1886, Benz solicitó la patente de su Motorwagen, considerado el primer vehículo diseñado para un motor de combustión interna. El primer viaje en automóvil lo hizo su mujer, Bertha, en 1888.",
+   "src": "Wikipedia · Benz Patent-Motorwagen",
+   "url": "https://es.wikipedia.org/wiki/Benz_Patent-Motorwagen"
+  },
+  {
+   "id": "ef-0129-02",
+   "md": "01-29",
+   "year": 1845,
+   "cat": "words",
+   "hook": "En 1845 se publicó El cuervo de Poe, el del famoso «Nunca más»",
+   "body": "El 29 de enero de 1845, el diario New York Evening Mirror publicó El cuervo, de Edgar Allan Poe, en el que un cuervo solo sabe decir «Nunca más». Se inspira en parte en un cuervo parlante de una novela de Dickens.",
+   "src": "Wikipedia · El cuervo (poema)",
+   "url": "https://es.wikipedia.org/wiki/El_cuervo_(poema)"
+  },
+  {
+   "id": "ef-0130-01",
+   "md": "01-30",
+   "year": 1969,
+   "cat": "art",
+   "hook": "El último concierto de los Beatles, en 1969, fue en una azotea de Londres",
+   "body": "A mediodía del 30 de enero de 1969 tocaron por sorpresa en la azotea de Apple Corps, con Billy Preston. Unos 40 minutos y casi sin público: fue su último concierto en vivo.",
+   "src": "Wikipedia · Concierto de The Beatles en la azotea",
+   "url": "https://es.wikipedia.org/wiki/Concierto_de_The_Beatles_en_la_azotea"
+  },
+  {
+   "id": "ef-0130-02",
+   "md": "01-30",
+   "year": 1826,
+   "cat": "places",
+   "hook": "En 1826 se inauguró en Gales uno de los primeros puentes colgantes modernos",
+   "body": "El puente colgante de Menai, obra de Thomas Telford entre la isla de Anglesey y Gales, se inauguró con gran fanfarria el 30 de enero de 1826. Recortó en 9 horas el viaje de 36 horas entre Londres y Holyhead.",
+   "src": "Wikipedia · Puente colgante de Menai",
+   "url": "https://es.wikipedia.org/wiki/Puente_colgante_de_Menai"
+  },
+  {
+   "id": "ef-0131-01",
+   "md": "01-31",
+   "year": 1862,
+   "cat": "space",
+   "hook": "En 1862 se vio por fin la compañera invisible de Sirio",
+   "body": "Bessel había deducido en 1844 que Sirio tenía una compañera. El 31 de enero de 1862, Alvan Graham Clark la observó por primera vez: hoy la llamamos Sirio B y es una enana blanca.",
+   "src": "Wikipedia · Sirio",
+   "url": "https://es.wikipedia.org/wiki/Sirio"
+  },
+  {
+   "id": "ef-0131-02",
+   "md": "01-31",
+   "year": 1961,
+   "cat": "animals",
+   "hook": "En 1961, el chimpancé Ham viajó al espacio y volvió sano y salvo",
+   "body": "El 31 de enero de 1961, el chimpancé Ham voló al espacio en una misión de prueba del proyecto Mercury. El vuelo duró 16 minutos y 39 segundos y, tras caer al mar, fue rescatado sano y salvo.",
+   "src": "Wikipedia · Ham (chimpancé)",
+   "url": "https://es.wikipedia.org/wiki/Ham_(chimpanc%C3%A9)"
+  }
+ ]
+}

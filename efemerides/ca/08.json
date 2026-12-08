@@ -1,0 +1,445 @@
+{
+ "lang": "ca",
+ "items": [
+  {
+   "id": "ef-0801-01",
+   "md": "08-01",
+   "year": 1971,
+   "cat": "art",
+   "hook": "El 1971, George Harrison va organitzar el Concert per Bangladesh a Nova York",
+   "body": "L'1 d'agost de 1971, a petició de Ravi Shankar, l'exbeatle va reunir grans músics al Madison Square Garden per recaptar fons per als refugiats. Del concert en van sortir una pel·lícula i un àlbum que va guanyar el Grammy a l'àlbum de l'any.",
+   "src": "Wikipedia · George Harrison",
+   "url": "https://es.wikipedia.org/wiki/George_Harrison"
+  },
+  {
+   "id": "ef-0802-01",
+   "md": "08-02",
+   "year": 1986,
+   "cat": "screen",
+   "hook": "El 1986 es va estrenar El castell en el cel, de Hayao Miyazaki",
+   "body": "La pel·lícula va arribar als cinemes del Japó el 2 d'agost de 1986. Es considera la primera feta per l'Studio Ghibli, tot i que de vegades aquest lloc s'atribueix a Nausicaä de la Vall del Vent.",
+   "src": "Wikipedia · Tenkū no Shiro Laputa",
+   "url": "https://es.wikipedia.org/wiki/Tenk%C5%AB_no_Shiro_Laputa"
+  },
+  {
+   "id": "ef-0803-01",
+   "md": "08-03",
+   "year": 1997,
+   "cat": "places",
+   "hook": "El 1997 es va inaugurar la Sky Tower d'Auckland, de 328 metres",
+   "body": "La torre de Nova Zelanda va obrir el 3 d'agost de 1997, després de dos anys i nou mesos d'obres. Rep uns 800.000 turistes l'any i a principis del 2009 era l'estructura més alta de l'hemisferi sud.",
+   "src": "Wikipedia · Sky Tower",
+   "url": "https://es.wikipedia.org/wiki/Sky_Tower"
+  },
+  {
+   "id": "ef-0803-02",
+   "md": "08-03",
+   "year": 1778,
+   "cat": "art",
+   "hook": "El 1778 es va inaugurar La Scala de Milà, un dels grans teatres d'òpera",
+   "body": "El teatre de La Scala, a Milà, es va inaugurar el 3 d'agost de 1778 amb l'òpera Europa riconosciuta, d'Antonio Salieri. Avui és un dels principals teatres d'òpera i ballet del món.",
+   "src": "Wikipedia · Teatro de La Scala",
+   "url": "https://es.wikipedia.org/wiki/Teatro_de_La_Scala"
+  },
+  {
+   "id": "ef-0804-01",
+   "md": "08-04",
+   "year": 1901,
+   "cat": "art",
+   "hook": "El 1901 va néixer Louis Armstrong, el gran trompetista del jazz",
+   "body": "Va néixer a Nova Orleans el 4 d'agost de 1901. Conegut com a Satchmo, és una de les figures més carismàtiques i innovadores de la història del jazz i el seu músic més popular.",
+   "src": "Wikipedia · Louis Armstrong",
+   "url": "https://es.wikipedia.org/wiki/Louis_Armstrong"
+  },
+  {
+   "id": "ef-0805-01",
+   "md": "08-05",
+   "year": 2011,
+   "cat": "space",
+   "hook": "El 2011 es va enlairar Juno, la sonda que va viatjar fins a Júpiter",
+   "body": "La sonda de la NASA es va llançar el 5 d'agost de 2011 i va arribar a l'òrbita de Júpiter el 5 de juliol de 2016, gairebé cinc anys després, per estudiar el planeta.",
+   "src": "Wikipedia · Juno (sonda espacial)",
+   "url": "https://es.wikipedia.org/wiki/Juno_(sonda_espacial)"
+  },
+  {
+   "id": "ef-0806-01",
+   "md": "08-06",
+   "year": 1538,
+   "cat": "hispanic",
+   "hook": "El 1538 es va fundar Bogotà, avui una de les capitals més altes del món",
+   "body": "Gonzalo Jiménez de Quesada va fundar la ciutat el 6 d'agost de 1538 amb la construcció de dotze cabanes i una capella. Bogotà és a uns 2.625 metres sobre el nivell del mar: és la tercera capital més alta del món.",
+   "src": "Wikipedia · Bogotá",
+   "url": "https://es.wikipedia.org/wiki/Bogot%C3%A1"
+  },
+  {
+   "id": "ef-0806-02",
+   "md": "08-06",
+   "year": 2012,
+   "cat": "space",
+   "hook": "El 2012, el robot Curiosity de la NASA es va posar a Mart",
+   "body": "El 6 d'agost de 2012, el robot Curiosity va tocar terra a Mart, on va començar a buscar pistes de si el planeta vermell va tenir o té vida.",
+   "src": "Wikipedia · NASA",
+   "url": "https://es.wikipedia.org/wiki/NASA"
+  },
+  {
+   "id": "ef-0807-01",
+   "md": "08-07",
+   "year": 1987,
+   "cat": "sports",
+   "hook": "El 1987, Lynne Cox va travessar nedant l'estret de Bering",
+   "body": "El 7 d'agost de 1987 va nedar de l'illa de Little Diomede, a Alaska, fins a Big Diomede, aleshores de la Unió Soviètica, en 2 hores i 5 minuts. Viatjar entre aquestes dues illes no estava permès.",
+   "src": "Wikipedia · Lynne Cox",
+   "url": "https://es.wikipedia.org/wiki/Lynne_Cox"
+  },
+  {
+   "id": "ef-0808-01",
+   "md": "08-08",
+   "year": 1786,
+   "cat": "places",
+   "hook": "El 1786, dos veïns de Chamonix van pujar per primer cop al Mont Blanc",
+   "body": "El 8 d'agost de 1786, Jacques Balmat, cercador de cristalls, i el metge Michel Gabriel Paccard van arribar al cim i van baixar sans i estalvis. Paccard volia veure com es comportava un baròmetre a aquella altitud.",
+   "src": "Wikipedia · Mont Blanc",
+   "url": "https://es.wikipedia.org/wiki/Mont_Blanc"
+  },
+  {
+   "id": "ef-0808-02",
+   "md": "08-08",
+   "year": 2008,
+   "cat": "sports",
+   "hook": "El 2008 van començar els Jocs Olímpics de Pequín, a les 8:08 del dia 8 del mes 8",
+   "body": "La cerimònia d'obertura dels Jocs de Pequín va començar a les 8:08 del vespre del 8 d'agost de 2008. Tant de vuit es deu en part al fet que en alguns països orientals el vuit es considera un número de la sort.",
+   "src": "Wikipedia · Juegos Olímpicos de Pekín 2008",
+   "url": "https://es.wikipedia.org/wiki/Juegos_Ol%C3%ADmpicos_de_Pek%C3%ADn_2008"
+  },
+  {
+   "id": "ef-0809-01",
+   "md": "08-09",
+   "year": 1934,
+   "cat": "art",
+   "hook": "El 1934 es va començar a publicar El Lotus Blau, l'aventura xinesa de Tintín",
+   "body": "Va sortir per lliuraments a Le Petit Vingtième des del 9 d'agost de 1934, a dues pàgines per setmana. Per primer cop Hergé es va documentar a fons, amb l'ajuda de l'estudiant xinès Zhang Chongren, i n'hi ha que el consideren el millor àlbum de la sèrie.",
+   "src": "Wikipedia · El Loto Azul",
+   "url": "https://es.wikipedia.org/wiki/El_Loto_Azul"
+  },
+  {
+   "id": "ef-0810-01",
+   "md": "08-10",
+   "year": 1990,
+   "cat": "space",
+   "hook": "El 1990, la sonda Magalhães va arribar a Venus després de fer una volta i mitja al Sol",
+   "body": "Per arribar-hi, la sonda va orbitar al voltant del Sol una vegada i mitja i va entrar en òrbita de Venus el 10 d'agost de 1990. El 1994 es va precipitar cap al planeta, tal com estava previst.",
+   "src": "Wikipedia · Magallanes (misión espacial)",
+   "url": "https://es.wikipedia.org/wiki/Magallanes_(misi%C3%B3n_espacial)"
+  },
+  {
+   "id": "ef-0811-01",
+   "md": "08-11",
+   "year": 1991,
+   "cat": "screen",
+   "hook": "El 1991 van néixer els Nicktoons, amb Doug, Rugrats i Ren i Stimpy",
+   "body": "El diumenge 11 d'agost de 1991 es va estrenar Doug, considerada el primer Nicktoon de Nickelodeon. La van seguir Rugrats i Ren i Stimpy, i el format es va repetir cada diumenge.",
+   "src": "Wikipedia · Nicktoons",
+   "url": "https://es.wikipedia.org/wiki/Nicktoons"
+  },
+  {
+   "id": "ef-0811-02",
+   "md": "08-11",
+   "year": 1992,
+   "cat": "places",
+   "hook": "El 1992 va obrir el Mall of America, un centre comercial gegant a Minnesota",
+   "body": "El Mall of America va obrir les portes al públic l'11 d'agost de 1992 a Bloomington, Minnesota. Abans d'obrir ja tenia sobrenoms com «el Megamall», i el 2006 va rebre 40 milions de visitants.",
+   "src": "Wikipedia · Mall of America",
+   "url": "https://es.wikipedia.org/wiki/Mall_of_America"
+  },
+  {
+   "id": "ef-0812-01",
+   "md": "08-12",
+   "year": 1990,
+   "cat": "ancient",
+   "hook": "El 1990 va aparèixer la Sue, el T. rex més complet trobat fins aleshores",
+   "body": "La paleontòloga aficionada Susan Hendrickson el va trobar a Dakota del Sud el 12 d'agost de 1990: més del 85 % de l'esquelet. El fòssil, batejat Sue en el seu honor, es va vendre en una subhasta per 7,6 milions de dòlars.",
+   "src": "Wikipedia · Tyrannosaurus",
+   "url": "https://es.wikipedia.org/wiki/Tyrannosaurus"
+  },
+  {
+   "id": "ef-0812-02",
+   "md": "08-12",
+   "year": 1981,
+   "cat": "inventions",
+   "hook": "El 1981 va sortir l'IBM PC, l'ordinador que va marcar l'estàndard dels PC",
+   "body": "El primer IBM PC es va posar a la venda el 12 d'agost de 1981. Era el model 5150 i va ser l'origen de la plataforma dels ordinadors compatibles IBM PC.",
+   "src": "Wikipedia · IBM PC",
+   "url": "https://es.wikipedia.org/wiki/IBM_PC"
+  },
+  {
+   "id": "ef-0813-01",
+   "md": "08-13",
+   "year": 1876,
+   "cat": "art",
+   "hook": "El 1876 va obrir el teatre que Wagner va construir per al seu cicle de l'Anell",
+   "body": "El 13 d'agost de 1876, acabat el Festspielhaus de Bayreuth, s'hi va estrenar el cicle complet de L'anell del nibelung. Des d'aleshores el teatre és la seu del Festival de Bayreuth.",
+   "src": "Wikipedia · Richard Wagner",
+   "url": "https://es.wikipedia.org/wiki/Richard_Wagner"
+  },
+  {
+   "id": "ef-0813-02",
+   "md": "08-13",
+   "year": 1899,
+   "cat": "screen",
+   "hook": "El 1899 va néixer Alfred Hitchcock, el gran mestre del suspens",
+   "body": "Alfred Hitchcock va néixer a Londres el 13 d'agost de 1899. Va ser pioner de moltes tècniques del cinema de suspens i del thriller psicològic, i el 1939 se'n va anar a treballar a Hollywood.",
+   "src": "Wikipedia · Alfred Hitchcock",
+   "url": "https://es.wikipedia.org/wiki/Alfred_Hitchcock"
+  },
+  {
+   "id": "ef-0814-01",
+   "md": "08-14",
+   "year": 2010,
+   "cat": "sports",
+   "hook": "El 2010 es van inaugurar a Singapur els primers Jocs Olímpics de la Joventut",
+   "body": "La cerimònia d'obertura va ser el 14 d'agost de 2010 a The Float at Marina Bay, un estadi per a 25.000 espectadors. Hi van competir 3.531 atletes d'entre 14 i 18 anys en 26 esports.",
+   "src": "Wikipedia · Juegos Olímpicos de la Juventud de Singapur 2010",
+   "url": "https://es.wikipedia.org/wiki/Juegos_Ol%C3%ADmpicos_de_la_Juventud_de_Singapur_2010"
+  },
+  {
+   "id": "ef-0815-01",
+   "md": "08-15",
+   "year": 1969,
+   "cat": "art",
+   "hook": "El 1969 va començar el festival de Woodstock, tres dies de pau i música",
+   "body": "El Festival de Woodstock es va celebrar des del divendres 15 d'agost fins al matí del dilluns 18 d'agost de 1969, en una granja de 240 hectàrees a Bethel, a l'estat de Nova York.",
+   "src": "Wikipedia · Festival de Woodstock",
+   "url": "https://es.wikipedia.org/wiki/Festival_de_Woodstock"
+  },
+  {
+   "id": "ef-0815-02",
+   "md": "08-15",
+   "year": 1914,
+   "cat": "places",
+   "hook": "El 1914 es va inaugurar el canal de Panamà, que uneix l'Atlàntic i el Pacífic",
+   "body": "El vapor Ancón va inaugurar oficialment el canal de Panamà el 15 d'agost de 1914. Des de la seva obertura ha donat servei a més de 700.000 vaixells.",
+   "src": "Wikipedia · Canal de Panamá",
+   "url": "https://es.wikipedia.org/wiki/Canal_de_Panam%C3%A1"
+  },
+  {
+   "id": "ef-0816-01",
+   "md": "08-16",
+   "year": 1960,
+   "cat": "records",
+   "hook": "El 1960, Joseph Kittinger va saltar en paracaigudes des de més de 31 km d'altura",
+   "body": "El 16 d'agost de 1960 va saltar des del globus Excelsior III a 31.333 metres. En caiguda lliure durant 4 minuts i 36 segons va arribar a 988 km/h abans d'obrir el paracaigudes.",
+   "src": "Wikipedia · Joseph Kittinger",
+   "url": "https://es.wikipedia.org/wiki/Joseph_Kittinger"
+  },
+  {
+   "id": "ef-0816-02",
+   "md": "08-16",
+   "year": 1958,
+   "cat": "art",
+   "hook": "El 1958 va néixer Madonna, la Reina del Pop",
+   "body": "Madonna Louise Ciccone va néixer el 16 d'agost de 1958 a Bay City, Michigan. Coneguda com la «Reina del Pop», destaca per reinventar-se una vegada i una altra en la seva música, els seus espectacles i la seva imatge.",
+   "src": "Wikipedia · Madonna",
+   "url": "https://es.wikipedia.org/wiki/Madonna"
+  },
+  {
+   "id": "ef-0817-01",
+   "md": "08-17",
+   "year": 1943,
+   "cat": "screen",
+   "hook": "El 1943 va néixer Robert De Niro, guanyador de dos Oscars",
+   "body": "Va néixer a Manhattan, Nova York, el 17 d'agost de 1943, fill únic de dos pintors. Va guanyar l'Oscar per El padrí II, com un jove Vito Corleone, i per Toro salvatge.",
+   "src": "Wikipedia · Robert De Niro",
+   "url": "https://es.wikipedia.org/wiki/Robert_De_Niro"
+  },
+  {
+   "id": "ef-0818-01",
+   "md": "08-18",
+   "year": 1868,
+   "cat": "science",
+   "hook": "El 1868, un eclipsi a l'Índia va posar els astrònoms sobre la pista de l'heli",
+   "body": "Pierre Janssen va viatjar a Guntur (Índia) per estudiar l'eclipsi total de sol del 18 d'agost de 1868. Allà podia observar les protuberàncies del Sol i deduir que contenia un altre element: l'heli. Se'l considera el seu descobridor.",
+   "src": "Wikipedia · Pierre Janssen",
+   "url": "https://es.wikipedia.org/wiki/Pierre_Janssen"
+  },
+  {
+   "id": "ef-0819-01",
+   "md": "08-19",
+   "year": 1960,
+   "cat": "animals",
+   "hook": "El 1960, els gossos Belka i Strelka van tornar sans de l'òrbita",
+   "body": "L'Sputnik 5 es va enlairar el 19 d'agost de 1960 amb els gossos Belka i Strelka, 40 ratolins, 2 rates i plantes. Va ser el primer vol que va portar animals a l'òrbita i els va tornar sans i estalvis a la Terra.",
+   "src": "Wikipedia · Sputnik 5",
+   "url": "https://es.wikipedia.org/wiki/Sputnik_5"
+  },
+  {
+   "id": "ef-0819-02",
+   "md": "08-19",
+   "year": 1883,
+   "cat": "art",
+   "hook": "El 1883 va néixer Coco Chanel, la dissenyadora que va canviar la moda femenina",
+   "body": "Coco Chanel va néixer a Saumur, França, el 19 d'agost de 1883. Va fundar la marca Chanel i és l'única dissenyadora de moda a la llista de les cent persones més influents del segle XX de la revista Time.",
+   "src": "Wikipedia · Coco Chanel",
+   "url": "https://es.wikipedia.org/wiki/Coco_Chanel"
+  },
+  {
+   "id": "ef-0820-01",
+   "md": "08-20",
+   "year": 1975,
+   "cat": "space",
+   "hook": "El 1975 es va enlairar Viking 1, la primera nau que va aterrar amb èxit a Mart",
+   "body": "Es va llançar el 20 d'agost de 1975 i va arribar a Mart en uns 11 mesos. El seu mòdul va aterrar el 20 de juliol de 1976 i va funcionar durant 2.307 dies, un rècord que no es va superar fins al 2010.",
+   "src": "Wikipedia · Viking 1",
+   "url": "https://es.wikipedia.org/wiki/Viking_1"
+  },
+  {
+   "id": "ef-0821-01",
+   "md": "08-21",
+   "year": 1821,
+   "cat": "places",
+   "hook": "El 1821, un vaixell britànic va descobrir l'illa Jarvis, en ple Pacífic",
+   "body": "El vaixell Eliza Francis la va trobar el 21 d'agost de 1821. És una illa deshabitada de 4,5 km², a mig camí entre Hawaii i les illes Cook, i no té aigua dolça.",
+   "src": "Wikipedia · Isla Jarvis",
+   "url": "https://es.wikipedia.org/wiki/Isla_Jarvis"
+  },
+  {
+   "id": "ef-0822-01",
+   "md": "08-22",
+   "year": 1851,
+   "cat": "sports",
+   "hook": "El 1851 es va córrer la regata que va donar origen a la Copa Amèrica de vela",
+   "body": "El 22 d'agost de 1851, en una volta a l'illa de Wight, la goleta America, del Club de Iots de Nova York, va vèncer catorze vaixells britànics. El trofeu, una gerra de plata, va acabar prenent el nom de la goleta.",
+   "src": "Wikipedia · Copa América (vela)",
+   "url": "https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_(vela)"
+  },
+  {
+   "id": "ef-0822-02",
+   "md": "08-22",
+   "year": 1902,
+   "cat": "inventions",
+   "hook": "El 1902 va néixer Cadillac, que va prendre el nom del fundador de Detroit",
+   "body": "La Cadillac Automobile Company va veure la llum el 22 d'agost de 1902. Els seus fundadors li van posar el nom de l'explorador francès Antoine Laumet de La Mothe, senyor de Cadillac, un dels fundadors de Detroit.",
+   "src": "Wikipedia · Cadillac",
+   "url": "https://es.wikipedia.org/wiki/Cadillac"
+  },
+  {
+   "id": "ef-0823-01",
+   "md": "08-23",
+   "year": 2023,
+   "cat": "space",
+   "hook": "El 2023, l'Índia es va posar a la Lluna a prop del seu pol sud",
+   "body": "El mòdul del Chandrayaan-3, amb el ròver Pragyan, va allunar amb èxit el 23 d'agost de 2023 a les 12.34 UTC, a prop de la regió del pol sud lunar. Abans, el mòdul del Chandrayaan-2 s'hi havia estavellat.",
+   "src": "Wikipedia · Chandrayaan-3",
+   "url": "https://es.wikipedia.org/wiki/Chandrayaan-3"
+  },
+  {
+   "id": "ef-0824-01",
+   "md": "08-24",
+   "year": 1995,
+   "cat": "inventions",
+   "hook": "El 1995 va sortir a la venda Windows 95, el que va estrenar el botó Inici",
+   "body": "Microsoft el va llançar al mercat el 24 d'agost de 1995 amb un èxit de vendes notable. Va portar el botó Inici i la barra de tasques, i el seu anunci feia servir la cançó Start Me Up dels Rolling Stones.",
+   "src": "Wikipedia · Windows 95",
+   "url": "https://es.wikipedia.org/wiki/Windows_95"
+  },
+  {
+   "id": "ef-0824-02",
+   "md": "08-24",
+   "year": 2016,
+   "cat": "space",
+   "hook": "El 2016 es va anunciar Pròxima b, el planeta més proper fora del sistema solar",
+   "body": "El descobriment de Pròxima Centauri b es va publicar a Nature el 24 d'agost de 2016. El va trobar un equip dirigit per Guillem Anglada-Escudé i és l'exoplaneta més proper al nostre sistema solar.",
+   "src": "Wikipedia · Próxima Centauri b",
+   "url": "https://es.wikipedia.org/wiki/Pr%C3%B3xima_Centauri_b"
+  },
+  {
+   "id": "ef-0825-01",
+   "md": "08-25",
+   "year": 1989,
+   "cat": "space",
+   "hook": "El 1989, la Voyager 2 va passar a prop de Neptú i hi va veure una gran taca fosca",
+   "body": "La sonda va fer la seva màxima aproximació a Neptú, a 4.950 km, el 25 d'agost de 1989. Va descobrir a la seva atmosfera una gran taca fosca que després podria haver desaparegut, segons el telescopi Hubble.",
+   "src": "Wikipedia · Voyager 2",
+   "url": "https://es.wikipedia.org/wiki/Voyager_2"
+  },
+  {
+   "id": "ef-0826-01",
+   "md": "08-26",
+   "year": 1968,
+   "cat": "art",
+   "hook": "El 1968 va sortir Hey Jude, dels Beatles, una cançó de més de set minuts",
+   "body": "El senzill es va publicar el 26 d'agost de 1968 als Estats Units. Paul McCartney la va escriure per consolar en Julian, el fill de John Lennon, i va ser la cançó més llarga a arribar al Top 10 britànic.",
+   "src": "Wikipedia · Hey Jude",
+   "url": "https://es.wikipedia.org/wiki/Hey_Jude"
+  },
+  {
+   "id": "ef-0827-01",
+   "md": "08-27",
+   "year": 1955,
+   "cat": "records",
+   "hook": "El 1955 es va publicar el primer Llibre Guinness dels rècords",
+   "body": "La primera edició va sortir el 27 d'agost de 1955 i aquell Nadal ja era el llibre més venut del Regne Unit. El van compilar Norris i Ross McWhirter per encàrrec de sir Hugh Beaver.",
+   "src": "Wikipedia · Libro Guinness de los récords",
+   "url": "https://es.wikipedia.org/wiki/Libro_Guinness_de_los_r%C3%A9cords"
+  },
+  {
+   "id": "ef-0828-01",
+   "md": "08-28",
+   "year": 1993,
+   "cat": "space",
+   "hook": "El 1993, la sonda Galileo va visitar l'asteroide Ida i li va trobar una lluna",
+   "body": "La Galileo va passar a prop d'Ida el 28 d'agost de 1993, camí de Júpiter. A les seves imatges hi va aparèixer Dàctil: Ida va ser el primer asteroide en què es va confirmar l'existència d'un satèl·lit.",
+   "src": "Wikipedia · (243) Ida",
+   "url": "https://es.wikipedia.org/wiki/(243)_Ida"
+  },
+  {
+   "id": "ef-0828-02",
+   "md": "08-28",
+   "year": 1845,
+   "cat": "science",
+   "hook": "El 1845 va sortir el primer número de Scientific American",
+   "body": "Scientific American es publica des del 28 d'agost de 1845, primer cada setmana i després cada mes. És la revista de publicació continuada més antiga dels Estats Units.",
+   "src": "Wikipedia · Scientific American",
+   "url": "https://es.wikipedia.org/wiki/Scientific_American"
+  },
+  {
+   "id": "ef-0829-01",
+   "md": "08-29",
+   "year": 1997,
+   "cat": "screen",
+   "hook": "El 1997 es va fundar Netflix, que va començar llogant DVD per correu",
+   "body": "L'empresa es va fundar el 29 d'agost de 1997 a Califòrnia. Un any després va començar a funcionar amb un servei de lloguer de DVD que s'enviaven per correu postal.",
+   "src": "Wikipedia · Netflix",
+   "url": "https://es.wikipedia.org/wiki/Netflix"
+  },
+  {
+   "id": "ef-0830-01",
+   "md": "08-30",
+   "year": 1909,
+   "cat": "ancient",
+   "hook": "El 1909 es va descobrir l'esquist de Burgess, ple de fòssils del Cambrià",
+   "body": "El paleontòleg Charles Walcott va descobrir el jaciment, a les Rocoses del Canadà, el 30 d'agost de 1909. Conserva restes d'animals del Cambrià Mitjà, de fa uns 505 milions d'anys.",
+   "src": "Wikipedia · Esquisto de Burgess",
+   "url": "https://es.wikipedia.org/wiki/Esquisto_de_Burgess"
+  },
+  {
+   "id": "ef-0830-02",
+   "md": "08-30",
+   "year": 1916,
+   "cat": "hispanic",
+   "hook": "El 1916, un vaixell xilè va rescatar els homes de Shackleton a l'Antàrtida",
+   "body": "El 30 d'agost de 1916, la Yelcho, comandada pel xilè Luis Pardo Villalón, va arribar a l'illa Elefant i va rescatar els 22 homes de Shackleton, que feia quatre mesos que hi eren. A Valparaíso els va rebre una multitud.",
+   "src": "Wikipedia · Ernest Shackleton",
+   "url": "https://es.wikipedia.org/wiki/Ernest_Shackleton"
+  },
+  {
+   "id": "ef-0831-01",
+   "md": "08-31",
+   "year": 1895,
+   "cat": "inventions",
+   "hook": "El 1895, el comte Zeppelin va patentar el seu dirigible",
+   "body": "Ferdinand von Zeppelin va rebre la patent el 31 d'agost de 1895: descrivia un dirigible amb diversos cossos portadors disposats l'un darrere l'altre. Avui els dirigibles rígids s'anomenen zepelins per ell.",
+   "src": "Wikipedia · Zeppelin",
+   "url": "https://es.wikipedia.org/wiki/Zeppelin"
+  }
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "lang": "ca",
+ "items": [
+  {
+   "id": "ef-0401-01",
+   "md": "04-01",
+   "year": 1976,
+   "cat": "inventions",
+   "hook": "El 1976 va néixer Apple, i un dels seus tres fundadors va vendre la seva part als 12 dies",
+   "body": "L'1 d'abril de 1976 Steve Wozniak, Steve Jobs i Ron Wayne van fundar Apple Computer. Dotze dies després, Wayne va vendre les seves accions per 800 dòlars.",
+   "src": "Wikipedia · Apple",
+   "url": "https://es.wikipedia.org/wiki/Apple"
+  },
+  {
+   "id": "ef-0401-02",
+   "md": "04-01",
+   "year": 2026,
+   "cat": "space",
+   "hook": "El 2026 es va enlairar Artemis II, el primer viatge tripulat cap a la Lluna des del 1972",
+   "body": "La missió Artemis II es va enlairar l'1 d'abril de 2026 des de Florida. La seva tripulació va arribar més lluny de la Terra que cap missió anterior i va batre el rècord que tenia l'Apol·lo 13.",
+   "src": "Wikipedia · Artemis II",
+   "url": "https://es.wikipedia.org/wiki/Artemis_II"
+  },
+  {
+   "id": "ef-0402-01",
+   "md": "04-02",
+   "year": 1800,
+   "cat": "art",
+   "hook": "El 1800 es va estrenar a Viena la Primera simfonia de Beethoven",
+   "body": "El 2 d'abril de 1800 es va estrenar la Simfonia núm. 1 de Beethoven en un teatre de Viena, en el primer concert propi del compositor. Segons la majoria de fonts, aquella nit també hi va sonar una simfonia de Mozart.",
+   "src": "Wikipedia · Sinfonía n.º 1 (Beethoven)",
+   "url": "https://es.wikipedia.org/wiki/Sinfon%C3%ADa_n.%C2%BA_1_(Beethoven)"
+  },
+  {
+   "id": "ef-0403-01",
+   "md": "04-03",
+   "year": 1905,
+   "cat": "hispanic",
+   "hook": "El 1905 va néixer el Boca Juniors, i els seus colors van sortir d'un vaixell suec",
+   "body": "El 3 d'abril de 1905 sis adolescents del barri de La Boca, fills d'immigrants italians, van fundar el Boca Juniors a Buenos Aires. El blau i el groc els van agafar de la bandera d'un vaixell suec.",
+   "src": "Wikipedia · Club Atlético Boca Juniors",
+   "url": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Boca_Juniors"
+  },
+  {
+   "id": "ef-0403-02",
+   "md": "04-03",
+   "year": 1973,
+   "cat": "inventions",
+   "hook": "El 1973 es va fer la primera trucada amb un telèfon mòbil",
+   "body": "Martin Cooper va fer la primera trucada amb un dels seus telèfons sense fil el 3 d'abril de 1973. Es va inspirar en el comunicador que feia servir el capità Kirk a Star Trek.",
+   "src": "Wikipedia · Martin Cooper",
+   "url": "https://es.wikipedia.org/wiki/Martin_Cooper"
+  },
+  {
+   "id": "ef-0404-01",
+   "md": "04-04",
+   "year": 1975,
+   "cat": "inventions",
+   "hook": "El 1975, Bill Gates i Paul Allen van fundar Microsoft",
+   "body": "El 4 d'abril de 1975 Paul Allen i Bill Gates van fundar Microsoft per crear i vendre intèrprets de BASIC per a l'Altair 8800, un petit ordinador de l'època.",
+   "src": "Wikipedia · Microsoft",
+   "url": "https://es.wikipedia.org/wiki/Microsoft"
+  },
+  {
+   "id": "ef-0405-01",
+   "md": "04-05",
+   "year": 1998,
+   "cat": "places",
+   "hook": "El 1998 es va obrir al Japó el que va ser el pont penjant més llarg del món",
+   "body": "El 5 d'abril de 1998 es va obrir al trànsit el pont de l'estret d'Akashi. El seu tram central, de 1.991 m, el va fer el pont penjant més llarg del món fins al 2022, i la travessia va passar de 40 minuts en transbordador a 5 en cotxe.",
+   "src": "Wikipedia · Puente del estrecho de Akashi",
+   "url": "https://es.wikipedia.org/wiki/Puente_del_estrecho_de_Akashi"
+  },
+  {
+   "id": "ef-0406-01",
+   "md": "04-06",
+   "year": 1974,
+   "cat": "art",
+   "hook": "El 1974, ABBA va guanyar Eurovisió amb «Waterloo»",
+   "body": "El 6 d'abril de 1974 «Waterloo» va representar Suècia a Eurovisió, a Brighton (Regne Unit). El director d'orquestra va sortir disfressat de Napoleó, i la cançó va donar a Suècia la seva primera victòria al festival.",
+   "src": "Wikipedia · ABBA",
+   "url": "https://es.wikipedia.org/wiki/ABBA"
+  },
+  {
+   "id": "ef-0407-01",
+   "md": "04-07",
+   "year": 2001,
+   "cat": "space",
+   "hook": "El 2001 es va enlairar la Mars Odyssey, rècord de nau activa en òrbita d'un altre planeta",
+   "body": "La NASA va llançar la sonda Mars Odyssey el 7 d'abril de 2001. Té el rècord de nau espacial activa durant més temps en òrbita al voltant d'un planeta diferent de la Terra.",
+   "src": "Wikipedia · Mars Odyssey",
+   "url": "https://es.wikipedia.org/wiki/Mars_Odyssey"
+  },
+  {
+   "id": "ef-0407-02",
+   "md": "04-07",
+   "year": 1964,
+   "cat": "inventions",
+   "hook": "El 1964, IBM va presentar el System/360, ordinadors que per fi s'entenien entre ells",
+   "body": "El 7 d'abril de 1964 IBM va llançar el System/360, la primera arquitectura d'ordinadors que permetia intercanviar programes i perifèrics entre els seus equips. Abans, cada màquina era una caixa tancada incompatible amb les altres.",
+   "src": "Wikipedia · IBM",
+   "url": "https://es.wikipedia.org/wiki/IBM"
+  },
+  {
+   "id": "ef-0408-01",
+   "md": "04-08",
+   "year": 1974,
+   "cat": "sports",
+   "hook": "El 1974, Hank Aaron va superar el rècord de jonrons de Babe Ruth",
+   "body": "El 8 d'abril de 1974, davant de 53.775 persones, Hank Aaron va fer el cop de sortida número 715 de la seva carrera i va deixar enrere el rècord de 714 de Babe Ruth. La pilota la va atrapar un llançador del seu mateix equip.",
+   "src": "Wikipedia · Hank Aaron",
+   "url": "https://es.wikipedia.org/wiki/Hank_Aaron"
+  },
+  {
+   "id": "ef-0408-02",
+   "md": "04-08",
+   "year": 2024,
+   "cat": "space",
+   "hook": "El 2024, un eclipsi total de Sol va creuar l'Amèrica del Nord de Mèxic al Canadà",
+   "body": "El 8 d'abril de 2024 hi va haver un eclipsi solar visible a l'Amèrica del Nord, que alguns mitjans van anomenar el Gran Eclipsi d'Amèrica del Nord. La Lluna va passar entre la Terra i el Sol i en va tapar la imatge.",
+   "src": "Wikipedia · Eclipse solar del 8 de abril de 2024",
+   "url": "https://es.wikipedia.org/wiki/Eclipse_solar_del_8_de_abril_de_2024"
+  },
+  {
+   "id": "ef-0409-01",
+   "md": "04-09",
+   "year": 1967,
+   "cat": "inventions",
+   "hook": "El 1967 va volar per primera vegada el Boeing 737, que acabaria sent un supervendes",
+   "body": "El Boeing 737 va fer el seu primer vol el 9 d'abril de 1967. Amb els anys es va convertir en l'avió comercial més venut de la història, fins al 2019.",
+   "src": "Wikipedia · Boeing 737",
+   "url": "https://es.wikipedia.org/wiki/Boeing_737"
+  },
+  {
+   "id": "ef-0410-01",
+   "md": "04-10",
+   "year": 2019,
+   "cat": "space",
+   "hook": "El 2019 es va publicar la primera imatge d'un forat negre",
+   "body": "El 10 d'abril de 2019 el projecte Telescopi de l'Horitzó d'Esdeveniments va publicar la primera imatge d'un forat negre: el de la galàxia Messier 87.",
+   "src": "Wikipedia · Telescopio del Horizonte de Sucesos",
+   "url": "https://es.wikipedia.org/wiki/Telescopio_del_Horizonte_de_Sucesos"
+  },
+  {
+   "id": "ef-0410-02",
+   "md": "04-10",
+   "year": 1925,
+   "cat": "words",
+   "hook": "El 1925 es va publicar El gran Gatsby, que al principi gairebé no es va vendre",
+   "body": "El gran Gatsby, de F. Scott Fitzgerald, es va publicar el 10 d'abril de 1925. Les crítiques van ser mixtes i el primer any només en va vendre uns 20.000 exemplars.",
+   "src": "Wikipedia · El gran Gatsby",
+   "url": "https://es.wikipedia.org/wiki/El_gran_Gatsby"
+  },
+  {
+   "id": "ef-0411-01",
+   "md": "04-11",
+   "year": 2001,
+   "cat": "sports",
+   "hook": "El 2001, Austràlia va guanyar 31-0 la Samoa Nord-americana: la golejada més gran",
+   "body": "L'11 d'abril de 2001 Austràlia va derrotar per 31-0 la Samoa Nord-americana. És un rècord mundial: la golejada més gran en partits internacionals.",
+   "src": "Wikipedia · Selección de fútbol de Australia",
+   "url": "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Australia"
+  },
+  {
+   "id": "ef-0411-02",
+   "md": "04-11",
+   "year": 1888,
+   "cat": "art",
+   "hook": "El 1888 va obrir el Concertgebouw d'Amsterdam amb 120 músics i 500 cantants",
+   "body": "La sala principal del Concertgebouw d'Amsterdam va obrir l'11 d'abril de 1888 amb un concert en què una orquestra de 120 músics i un cor de 500 cantants van interpretar obres de Wagner, Händel, Bach i Beethoven.",
+   "src": "Wikipedia · Concertgebouw",
+   "url": "https://es.wikipedia.org/wiki/Concertgebouw"
+  },
+  {
+   "id": "ef-0412-01",
+   "md": "04-12",
+   "year": 1961,
+   "cat": "space",
+   "hook": "El 1961, Iuri Gagarin va ser el primer ésser humà que va viatjar a l'espai",
+   "body": "El 12 d'abril de 1961 es va enlairar la Vostok 1 amb Iuri Gagarin a bord, el primer home a l'espai. El vol va durar 108 minuts: 9 per entrar en òrbita i després una volta completa a la Terra.",
+   "src": "Wikipedia · Vostok 1",
+   "url": "https://es.wikipedia.org/wiki/Vostok_1"
+  },
+  {
+   "id": "ef-0412-02",
+   "md": "04-12",
+   "year": 1992,
+   "cat": "places",
+   "hook": "El 1992 va obrir Disneyland Paris, aleshores anomenat Euro Disney",
+   "body": "El complex Euro Disney Resort, avui Disneyland Paris, va obrir al públic el 12 d'abril de 1992. Va ser el segon resort Disney fora dels Estats Units, després del de Tòquio.",
+   "src": "Wikipedia · Disneyland Paris",
+   "url": "https://es.wikipedia.org/wiki/Disneyland_Paris"
+  },
+  {
+   "id": "ef-0413-01",
+   "md": "04-13",
+   "year": 2019,
+   "cat": "records",
+   "hook": "El 2019 va volar per primera vegada l'avió amb les ales més llargues del món",
+   "body": "L'Stratolaunch va volar per primera vegada el 13 d'abril de 2019 a Mojave (Estats Units). Les seves ales fan 117 m de punta a punta: més que un camp de futbol.",
+   "src": "Wikipedia · Scaled Composites Stratolaunch",
+   "url": "https://es.wikipedia.org/wiki/Scaled_Composites_Stratolaunch"
+  },
+  {
+   "id": "ef-0414-01",
+   "md": "04-14",
+   "year": 2023,
+   "cat": "space",
+   "hook": "El 2023 es va enlairar JUICE, una nau que no arribarà a Júpiter fins al 2031",
+   "body": "La nau europea JUICE es va llançar el 14 d'abril de 2023 i arribarà a Júpiter el juliol de 2031, després d'uns vuit anys de viatge. Estudiarà tres de les seves llunes gelades: Ganimedes, Europa i Cal·listo.",
+   "src": "Wikipedia · Jupiter Icy Moons Explorer",
+   "url": "https://es.wikipedia.org/wiki/Jupiter_Icy_Moons_Explorer"
+  },
+  {
+   "id": "ef-0414-02",
+   "md": "04-14",
+   "year": 1900,
+   "cat": "sports",
+   "hook": "El 1900 va néixer a París la Unió Ciclista Internacional",
+   "body": "La Unió Ciclista Internacional (UCI) es va fundar el 14 d'abril de 1900 a París, amb les federacions de França, Bèlgica, Itàlia, Suïssa i els Estats Units.",
+   "src": "Wikipedia · Unión Ciclista Internacional",
+   "url": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Ciclista_Internacional"
+  },
+  {
+   "id": "ef-0415-01",
+   "md": "04-15",
+   "year": 1755,
+   "cat": "words",
+   "hook": "El 1755 va sortir el gran diccionari de Samuel Johnson, tan car que gairebé no es venia",
+   "body": "El diccionari d'anglès de Samuel Johnson es va publicar el 15 d'abril de 1755. Era enorme i car, així que durant trenta anys només se'n van vendre uns 200 exemplars l'any de mitjana.",
+   "src": "Wikipedia · A Dictionary of the English Language",
+   "url": "https://es.wikipedia.org/wiki/A_Dictionary_of_the_English_Language"
+  },
+  {
+   "id": "ef-0415-02",
+   "md": "04-15",
+   "year": 1947,
+   "cat": "sports",
+   "hook": "El 1947 va debutar Jackie Robinson i va trencar la barrera racial del beisbol",
+   "body": "El 15 d'abril de 1947 Jackie Robinson va debutar a les Grans Lligues, el primer jugador negre a fer-ho. Des del 2004, cada 15 d'abril tots els jugadors porten el seu número, el 42.",
+   "src": "Wikipedia · Jackie Robinson",
+   "url": "https://es.wikipedia.org/wiki/Jackie_Robinson"
+  },
+  {
+   "id": "ef-0416-01",
+   "md": "04-16",
+   "year": 1912,
+   "cat": "records",
+   "hook": "El 1912, Harriet Quimby va ser la primera dona a travessar volant la Mànega",
+   "body": "El 16 d'abril de 1912 Harriet Quimby es va enlairar de Dover (Anglaterra) i va travessar el canal de la Mànega en 59 minuts. Va aterrar en una platja de França, a uns 40 km de Calais.",
+   "src": "Wikipedia · Harriet Quimby",
+   "url": "https://es.wikipedia.org/wiki/Harriet_Quimby"
+  },
+  {
+   "id": "ef-0417-01",
+   "md": "04-17",
+   "year": 1964,
+   "cat": "inventions",
+   "hook": "El 1964 es va presentar el Ford Mustang, que va vendre un milió en dos anys",
+   "body": "El Ford Mustang es va presentar al públic el 17 d'abril de 1964 a la Fira Mundial de Nova York. Les vendes del primer any van superar les 400.000 unitats i van arribar al milió en dos anys.",
+   "src": "Wikipedia · Ford Mustang",
+   "url": "https://es.wikipedia.org/wiki/Ford_Mustang"
+  },
+  {
+   "id": "ef-0417-02",
+   "md": "04-17",
+   "year": 1964,
+   "cat": "records",
+   "hook": "El 1964, Jerrie Mock va ser la primera dona que va fer la volta al món volant sola",
+   "body": "Jerrie Mock va acabar el 17 d'abril de 1964 la primera volta al món en avió feta per una dona en solitari. Va trigar 29 dies, amb 21 parades i gairebé 36.800 km.",
+   "src": "Wikipedia · Jerrie Mock",
+   "url": "https://es.wikipedia.org/wiki/Jerrie_Mock"
+  },
+  {
+   "id": "ef-0418-01",
+   "md": "04-18",
+   "year": 1923,
+   "cat": "sports",
+   "hook": "El 1923 va obrir el Yankee Stadium, al Bronx de Nova York",
+   "body": "L'antic Yankee Stadium va obrir les portes el 18 d'abril de 1923 al Bronx (Nova York). Va ser la casa dels New York Yankees fins que va tancar el 2008.",
+   "src": "Wikipedia · Yankee Stadium (1923)",
+   "url": "https://es.wikipedia.org/wiki/Yankee_Stadium_(1923)"
+  },
+  {
+   "id": "ef-0419-01",
+   "md": "04-19",
+   "year": 1975,
+   "cat": "space",
+   "hook": "El 1975, l'Índia va llançar el seu primer satèl·lit i li va posar el nom d'un astrònom",
+   "body": "El satèl·lit Aryabhata, el primer fabricat per l'Índia, es va llançar el 19 d'abril de 1975 des de Kapustin Iar. El seu nom ve del matemàtic i astrònom indi Aryabhata.",
+   "src": "Wikipedia · Aryabhata (satélite)",
+   "url": "https://es.wikipedia.org/wiki/Aryabhata_(sat%C3%A9lite)"
+  },
+  {
+   "id": "ef-0419-02",
+   "md": "04-19",
+   "year": 1925,
+   "cat": "hispanic",
+   "hook": "El 1925 va néixer el Colo-Colo, amb el nom d'un cap maputxe",
+   "body": "El Colo-Colo, el club de futbol xilè, es va fundar el 19 d'abril de 1925 a l'Estadi El Llano. Luis Contreras va triar el nom del cap maputxe Colo Colo per al nou equip.",
+   "src": "Wikipedia · Club Social y Deportivo Colo-Colo",
+   "url": "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Colo-Colo"
+  },
+  {
+   "id": "ef-0420-01",
+   "md": "04-20",
+   "year": 1535,
+   "cat": "nature",
+   "hook": "El 1535, el cel d'Estocolm es va omplir d'anells i sols de més, i algú ho va pintar",
+   "body": "El 20 d'abril de 1535 es va veure a Estocolm un parheli, un fenomen atmosfèric. El quadre que el retrata és segurament la imatge més antiga de la ciutat i la representació més antiga d'un parheli.",
+   "src": "Wikipedia · Vädersolstavlan",
+   "url": "https://es.wikipedia.org/wiki/V%C3%A4dersolstavlan"
+  },
+  {
+   "id": "ef-0420-02",
+   "md": "04-20",
+   "year": 2008,
+   "cat": "sports",
+   "hook": "El 2008, Danica Patrick va ser la primera dona que va guanyar una cursa d'IndyCar",
+   "body": "El 20 d'abril de 2008 Danica Patrick va guanyar les 300 milles del Japó, a Motegi, i es va convertir en la primera dona que guanyava una cursa de la IndyCar Series. Va avançar el líder a dues voltes del final.",
+   "src": "Wikipedia · Danica Patrick",
+   "url": "https://es.wikipedia.org/wiki/Danica_Patrick"
+  },
+  {
+   "id": "ef-0421-01",
+   "md": "04-21",
+   "year": 1960,
+   "cat": "places",
+   "hook": "El 1960 es va inaugurar Brasília, una capital construïda en només 41 mesos",
+   "body": "El 21 d'abril de 1960, després de 41 mesos d'obres, es va inaugurar Brasília. Aquell mateix any va passar a ser oficialment la capital del Brasil.",
+   "src": "Wikipedia · Brasilia",
+   "url": "https://es.wikipedia.org/wiki/Brasilia"
+  },
+  {
+   "id": "ef-0421-02",
+   "md": "04-21",
+   "year": 1977,
+   "cat": "art",
+   "hook": "El 1977 es va estrenar a Broadway el musical Annie, que va guanyar set premis Tony",
+   "body": "El musical Annie va debutar el 21 d'abril de 1977 a l'Alvin Theatre de Broadway. Va guanyar set premis Tony i un any després va arribar al West End de Londres.",
+   "src": "Wikipedia · Annie (musical)",
+   "url": "https://es.wikipedia.org/wiki/Annie_(musical)"
+  },
+  {
+   "id": "ef-0422-01",
+   "md": "04-22",
+   "year": 1970,
+   "cat": "nature",
+   "hook": "El 1970 es va celebrar el primer Dia de la Terra",
+   "body": "La primera manifestació del Dia de la Terra es va fer el 22 d'abril de 1970 als Estats Units, per demanar que es creés una agència que protegís el medi ambient.",
+   "src": "Wikipedia · Día Internacional de la Madre Tierra",
+   "url": "https://es.wikipedia.org/wiki/D%C3%ADa_Internacional_de_la_Madre_Tierra"
+  },
+  {
+   "id": "ef-0423-01",
+   "md": "04-23",
+   "year": 1516,
+   "cat": "food",
+   "hook": "El 1516, Baviera va decidir que la cervesa només podia dur tres ingredients",
+   "body": "La Llei de la puresa es va decretar el 23 d'abril de 1516 a Baviera: la cervesa només es podia fer amb aigua, ordi maltat i llúpol.",
+   "src": "Wikipedia · Ley de pureza de 1516",
+   "url": "https://es.wikipedia.org/wiki/Ley_de_pureza_de_1516"
+  },
+  {
+   "id": "ef-0423-02",
+   "md": "04-23",
+   "year": 1982,
+   "cat": "inventions",
+   "hook": "El 1982 va sortir el ZX Spectrum, un ordinador domèstic de 125 lliures",
+   "body": "El ZX Spectrum, un ordinador de 8 bits de la britànica Sinclair Research, es va posar a la venda el 23 d'abril de 1982. El model de 16 KB costava 125 lliures.",
+   "src": "Wikipedia · Sinclair ZX Spectrum",
+   "url": "https://es.wikipedia.org/wiki/Sinclair_ZX_Spectrum"
+  },
+  {
+   "id": "ef-0424-01",
+   "md": "04-24",
+   "year": 1990,
+   "cat": "space",
+   "hook": "El 1990 es va llançar el telescopi espacial Hubble",
+   "body": "El Hubble es va posar en òrbita el 24 d'abril de 1990, a la missió STS-31, com a projecte conjunt de la NASA i l'Agència Espacial Europea. Porta el nom de l'astrònom Edwin Hubble.",
+   "src": "Wikipedia · Telescopio espacial Hubble",
+   "url": "https://es.wikipedia.org/wiki/Telescopio_espacial_Hubble"
+  },
+  {
+   "id": "ef-0424-02",
+   "md": "04-24",
+   "year": 1913,
+   "cat": "places",
+   "hook": "El 1913 va obrir el Woolworth Building, el gratacel més alt del món",
+   "body": "El gratacel Woolworth de Nova York va obrir les portes el 24 d'abril de 1913. Fa 241 metres i va ser el gratacel més alt del món fins a finals dels anys vint.",
+   "src": "Wikipedia · Woolworth Building",
+   "url": "https://es.wikipedia.org/wiki/Woolworth_Building"
+  },
+  {
+   "id": "ef-0425-01",
+   "md": "04-25",
+   "year": 1953,
+   "cat": "science",
+   "hook": "El 1953 es va publicar que l'ADN té forma de doble hèlix",
+   "body": "El 25 d'abril de 1953 Francis Crick i James Watson van publicar a la revista Nature l'estructura en doble hèlix de l'ADN. Es van basar en imatges de raigs X de Rosalind Franklin i Maurice Wilkins.",
+   "src": "Wikipedia · Francis Crick",
+   "url": "https://es.wikipedia.org/wiki/Francis_Crick"
+  },
+  {
+   "id": "ef-0426-01",
+   "md": "04-26",
+   "year": 1956,
+   "cat": "ocean",
+   "hook": "El 1956 va salpar l'Ideal X, el vaixell que va canviar el comerç amb contenidors",
+   "body": "El 26 d'abril de 1956 l'Ideal X va sortir del port de Newark (Nova Jersey) carregat de contenidors metàl·lics cap a Houston. Va ser el primer portacontenidors amb èxit comercial i va començar una revolució en el transport marítim.",
+   "src": "Wikipedia · Buque portacontenedores",
+   "url": "https://es.wikipedia.org/wiki/Buque_portacontenedores"
+  },
+  {
+   "id": "ef-0426-02",
+   "md": "04-26",
+   "year": 1803,
+   "cat": "space",
+   "hook": "El 1803 van caure més de 3.000 pedres del cel sobre un poble francès",
+   "body": "La tarda del 26 d'abril de 1803 va caure una pluja de més de 3.000 fragments de meteorit sobre L'Aigle, a Normandia. L'informe del científic Jean-Baptiste Biot va demostrar que aquelles roques venien de l'espai.",
+   "src": "Wikipedia · L'Aigle (meteorito)",
+   "url": "https://es.wikipedia.org/wiki/L%27Aigle_(meteorito)"
+  },
+  {
+   "id": "ef-0427-01",
+   "md": "04-27",
+   "year": 2005,
+   "cat": "inventions",
+   "hook": "El 2005 es va enlairar per primera vegada l'Airbus A380, el gran avió de passatgers",
+   "body": "El 27 d'abril de 2005 el primer Airbus A380 es va enlairar de Tolosa (França) amb 421 tones, el pes més gran de la història d'un avió civil. És l'avió de passatgers més gran del món.",
+   "src": "Wikipedia · Airbus A380",
+   "url": "https://es.wikipedia.org/wiki/Airbus_A380"
+  },
+  {
+   "id": "ef-0428-01",
+   "md": "04-28",
+   "year": 1973,
+   "cat": "art",
+   "hook": "El 1973, The Dark Side of the Moon de Pink Floyd va arribar al número 1 als EUA",
+   "body": "El 28 d'abril de 1973 el disc de Pink Floyd va arribar al número u de la llista Billboard. Només hi va estar una setmana al capdamunt, però es va quedar a les llistes durant anys.",
+   "src": "Wikipedia · The Dark Side of the Moon",
+   "url": "https://es.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
+  },
+  {
+   "id": "ef-0429-01",
+   "md": "04-29",
+   "year": 1826,
+   "cat": "space",
+   "hook": "El 1826 es va descobrir Centaurus A, la cinquena galàxia més brillant del cel",
+   "body": "James Dunlop va descobrir la galàxia Centaurus A el 29 d'abril de 1826, des de l'observatori de Parramatta. És la cinquena galàxia més brillant del cel, tot i que només es veu bé des de l'hemisferi sud.",
+   "src": "Wikipedia · Centaurus A",
+   "url": "https://es.wikipedia.org/wiki/Centaurus_A"
+  },
+  {
+   "id": "ef-0430-01",
+   "md": "04-30",
+   "year": 1939,
+   "cat": "places",
+   "hook": "El 1939 va obrir la Fira de Nova York, amb una càpsula del temps per a l'any 6939",
+   "body": "El 30 d'abril de 1939 es va inaugurar la Fira Mundial de Nova York, amb el lema «Construint el món del futur». Una de les atraccions més visitades va ser una càpsula del temps que no s'obrirà fins a l'any 6939.",
+   "src": "Wikipedia · Feria Mundial de Nueva York de 1939",
+   "url": "https://es.wikipedia.org/wiki/Feria_Mundial_de_Nueva_York_de_1939"
+  }
+ ]
+}
